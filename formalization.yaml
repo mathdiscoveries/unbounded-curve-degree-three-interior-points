@@ -33,7 +33,7 @@ sources:
     location: "arXiv:2206.01253v2, Theorem 1.2"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "Theorem 1.2 (every simple order type with at most 2 interior points is inscribable) is markedDisk_of_interior_le_two. The written proof uses it in Section 7, for the upper bound d_k <= 2 for k <= 2 and, in the arguments for minimal failures of the degree-d condition and of the marked disk condition, to rule out fewer than three interior points. Lean does not assume it and proves it by another argument than the paper. The paper also gives d_k = 2 for k <= 2 and d_k >= 3 for k >= 3, which degreeBound_eq contains. It asks Questions 1.5, 1.6 and 4.3. no_universal_zeroSet, degreeBound_eq and large_minimally_uninscribable answer them negatively, the first two for k >= 3."
+    note: "Theorem 1.2 (every simple order type with at most 2 interior points is inscribable) is markedDisk_of_interior_le_two. The written proof, sources/proof.md, uses it in its last section, for the upper bound d_k <= 2 for k <= 2 and, in the arguments for minimal failures of the degree-d condition and of the marked disk condition, to rule out fewer than three interior points. Lean does not assume it and proves it by another argument than the paper. The paper also gives d_k = 2 for k <= 2 and d_k >= 3 for k >= 3, which degreeBound_eq contains. It asks Questions 1.5, 1.6 and 4.3. no_universal_zeroSet, degreeBound_eq and large_minimally_uninscribable answer them negatively, the first two for k >= 3."
   - title: "From Crossing-Free Graphs on Wheel Sets to Embracing Simplices and Polytopes with Few Vertices"
     authors:
       - "Alexander Pilz"
