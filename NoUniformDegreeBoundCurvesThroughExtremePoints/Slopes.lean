@@ -14,8 +14,9 @@ A point seen from an interior point `D` has a slope with respect to the directio
 point. The order of these slopes is determined by the signs of the order type, which is the first assertion of
 Lemma 1 of the written proof. The second assertion is that the pairs of slopes at two interior points of the
 points of a plane set with empty interior again form a set with empty interior. Together with the lists of
-nondecreasing functions this gives a fixed finite list of definable families of nondecreasing functions,
-instantiated by a parameter choice for each member of a definable family, each placement of the three
+nondecreasing functions this gives, for a family of plane sets with empty interior that is definable in an
+o-minimal expansion of the ordered real field, a fixed finite list of definable families of nondecreasing
+functions, instantiated by a parameter choice for each member of the family, each placement of the three
 interior points, and each finite sample of points whose slopes at two distinct interior points increase
 together.
 -/
@@ -161,9 +162,10 @@ def partner : Fin 3 → Fin 3 := ![1, 0, 1]
 /-- The slope of `P` at the interior point number `D` for the three interior points `c`. -/
 def centerSlope (c : Fin 3 → Plane) (D : Fin 3) (P : Plane) : ℝ := slopeAt (c D) (c (partner D)) P
 
-/-- Lemmas 1 and 2 combined: for a definable family of plane sets with empty interior there is one finite list of
-definable families of nondecreasing functions that serves every member of the family, all positions of three
-interior points and all finite sets of points with increasing slopes at two of them. -/
+/-- Lemmas 1 and 2 combined: for a family of plane sets with empty interior that is definable in an o-minimal
+expansion of the ordered real field there is one finite list of definable families of nondecreasing functions that
+serves every member of the family, all positions of three interior points and all finite sets of points with
+increasing slopes at two of them. -/
 theorem exists_slope_list {L : FirstOrder.Language.{u, v}} [L.Structure ℝ]
     (hL : IsOMinimalRealFieldExpansion L) {m : ℕ} {T : Set (Fin m → ℝ)} {S : Set ((Fin m → ℝ) × Plane)}
     (hS : IsDefinableFamily L S) (hST : ∀ z ∈ S, z.1 ∈ T)

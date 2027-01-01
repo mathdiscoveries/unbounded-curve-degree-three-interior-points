@@ -17,14 +17,14 @@ public import Mathlib.Topology.Instances.Real.Lemmas
 /-!
 # No uniform degree bound for curves through the extreme points of order types with three interior points
 
-An order type records on which side of the line through any two of finitely many labeled points a third one
-lies. Its extreme labels are the vertices of the convex hull. This file states that three interior points
-already suffice for order types whose extreme points cannot all lie, in any realization, on a curve of a given
-degree, or on any member of a given definable family of plane sets with empty interior. Every
-restriction that keeps few extreme points can still be drawn in a disk with those points on its boundary. The
-least degree that suffices for all types with at most `k` interior points is therefore `2` for `k ≤ 2` and
-infinite for `k ≥ 3`, and there are arbitrarily large minimal obstructions with exactly three interior points.
-All proofs are placeholders.
+An order type records on which side of the line through any two of finitely many labeled points a third one lies.
+Its extreme labels are the vertices of the convex hull. This file states that three interior points already suffice
+for order types whose extreme points cannot all lie, in any realization, on a curve of a given degree, or on any
+member of a given family of plane sets with empty interior that is definable in an o-minimal expansion of the
+ordered real field. Every restriction that keeps few extreme points can still be drawn in a disk with those points
+on its boundary. The least degree that suffices for all types with at most `k` interior points is therefore `2` for
+`k ≤ 2` and infinite for `k ≥ 3`, and there are arbitrarily large minimal obstructions with exactly three interior
+points. All proofs are placeholders.
 -/
 
 @[expose] public section

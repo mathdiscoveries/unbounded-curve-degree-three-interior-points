@@ -15,11 +15,11 @@ public import Mathlib.Data.Set.Finite.List
 # Why one member of the family misses a point of every block
 
 This file holds the combinatorial heart of the proof, Lemmas 6, 7 and 8 of the written proof, in a form without
-geometry. Going once around a circuit composes `ℓ` nondecreasing functions, one for each step. The two circuits
-give the letters of two finite alphabets. The advances of the columns make the full word of a row exceed the
-letter of the second circuit, while the shortened word stays below it. By the comparison of words the same
-word is long at one row and short at a later one, so a definable condition changes in every round, which is
-impossible for too many rounds.
+geometry. Definability refers throughout to an o-minimal expansion of the ordered real field. Going once around a
+circuit composes `ℓ` nondecreasing functions, one for each step. The two circuits give the letters of two finite
+alphabets. The advances of the columns make the full word of a row exceed the letter of the second circuit, while
+the shortened word stays below it. By the comparison of words the same word is long at one row and short at a later
+one, so a definable condition changes in every round, which is impossible for too many rounds.
 -/
 
 @[expose] public section

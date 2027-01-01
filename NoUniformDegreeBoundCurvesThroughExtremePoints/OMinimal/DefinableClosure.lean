@@ -27,7 +27,7 @@ open Set FirstOrder
 
 namespace FirstOrder.Language
 
-/-! ### 1. Pigeonhole Fiber-Cardinality Formulas and Tuple Definability Helpers -/
+/-! ### 1. Definability Helpers -/
 
 section FiberAndDefinability
 
@@ -63,7 +63,7 @@ private lemma definable_of_forall_singleton_definable {α : Type*} {A B : Set M}
 
 end FiberAndDefinability
 
-/-! ### 2. Definable and Algebraic Closure Operators and Elementary Invariance -/
+/-! ### 2. The Definable Closure Operator -/
 
 section ClosureOperators
 

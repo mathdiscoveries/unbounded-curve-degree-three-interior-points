@@ -30,7 +30,7 @@ theorem rationalSign_eq_sturm (x : ℝ) : rationalSign x = (Sturm.sgn x : ℚ) :
   · simp [sign_apply, Sturm.sgn, h]
 
 /-- Literal sum over `H.roots.toFinset` (the distinct real roots of `H` when `H ≠ 0`,
-and the empty list with sum `0` when `H = 0`) equals a computation using only
+and the empty finset with sum `0` when `H = 0`) equals a computation using only
 polynomial arithmetic, zero tests, degrees and leading-coefficient signs. -/
 theorem tarskiQuery_eq_remainder_variation (H Q : ℝ[X]) :
     tarskiQuery H Q = (Sturm.seqVarRSturm H (H.derivative * Q) : ℚ) := by

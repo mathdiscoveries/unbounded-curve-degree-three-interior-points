@@ -168,15 +168,15 @@ theorem poly_le (D : OMinimalStructure) {n : ℕ} (P Q : MvPolynomial (Fin n) �
       exact ⟨fun ⟨t, ht⟩ ↦ by linarith [sq_nonneg t],
         fun hle ↦ ⟨Real.sqrt (eval x Q - eval x P), (Real.sq_sqrt (sub_nonneg.mpr hle)).symm⟩⟩)
 
-/-- Lower open half-space `{x | c < x i}` is definable in `D`. -/
+/-- Upper open half-space `{x | c < x i}` is definable in `D`. -/
 theorem const_lt_coord (D : OMinimalStructure) {n : ℕ} (c : ℝ) (i : Fin n) :
     D.IsDefinable {x : Fin n → ℝ | c < x i} := (poly_le D (X i) (C c)).compl.of_eq (by ext x; simp)
 
-/-- Upper open half-space `{x | x i < c}` is definable in `D`. -/
+/-- Lower open half-space `{x | x i < c}` is definable in `D`. -/
 theorem coord_lt_const (D : OMinimalStructure) {n : ℕ} (i : Fin n) (c : ℝ) :
     D.IsDefinable {x : Fin n → ℝ | x i < c} := (poly_le D (C c) (X i)).compl.of_eq (by ext x; simp)
 
-/-- Lower closed half-space `{x | c ≤ x i}` is definable in `D`. -/
+/-- Upper closed half-space `{x | c ≤ x i}` is definable in `D`. -/
 theorem const_le_coord (D : OMinimalStructure) {n : ℕ} (c : ℝ) (i : Fin n) :
     D.IsDefinable {x : Fin n → ℝ | c ≤ x i} := (poly_le D (C c) (X i)).of_eq (by ext x; simp)
 

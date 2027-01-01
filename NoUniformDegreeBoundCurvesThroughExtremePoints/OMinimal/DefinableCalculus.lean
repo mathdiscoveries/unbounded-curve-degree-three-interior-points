@@ -397,7 +397,7 @@ theorem infDist_fiber {p n : ℕ} {S : Set (Fin (p + n) → ℝ)} (hS : D.IsDefi
 
 end IsDefinableFun
 
-/-! ### Definable Continuity and Partial Derivative Loci -/
+/-! ### Definability of the Points of Continuity -/
 
 namespace IsDefinable
 
@@ -618,7 +618,7 @@ theorem exists_definableFun_skolem {D : OMinimalStructure} {p : ℕ}
   rw [← hsnoc (s w)]
   exact hs_sel w ⟨![t], by simpa [hsnoc ![t]] using ht⟩
 
-/-! ### Partial Derivatives and 1D/Multivariable Smoothness -/
+/-! ### Partial Derivatives -/
 
 /-- The `i`-th partial derivative of `f : (Fin n → ℝ) → ℝ` at `x`. -/
 noncomputable def partialDeriv {n : ℕ} (i : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) : ℝ :=
@@ -812,7 +812,7 @@ theorem IsDefinableFun.partialDeriv {D : OMinimalStructure} {n : ℕ} {U : Set (
   exact ⟨fun ⟨hxU, hd⟩ ↦ ⟨⟨hxU, hd.differentiableAt⟩, hd.deriv.symm⟩,
     fun ⟨⟨hxU, hd⟩, heq⟩ ↦ ⟨hxU, heq.symm ▸ hd.hasDerivAt⟩⟩
 
-/-! ### 1D Piecewise Regularity and Multivariable `C¹`/`C²` Criteria -/
+/-! ### Differentiability of Definable Functions of One Variable -/
 
 private lemma definableFun_lang_of_fin_one {D : OMinimalStructure} {U : Set (Fin 1 → ℝ)}
     {f : ℝ → ℝ} (hf : D.IsDefinableFun U (fun x ↦ f (x 0))) :

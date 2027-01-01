@@ -12,9 +12,10 @@ public import NoUniformDegreeBoundCurvesThroughExtremePoints.Rounds
 /-!
 # Every member of the family misses a point of each block
 
-In every realization of the example the slopes along the two circuits are ordered as the abstract comparison
-of rounds requires. If all points of a block of rows were on one member of the family, functions from one
-finite list would connect the slopes at the two ends of each vertex, and the comparison excludes this.
+The family consists of plane sets with empty interior and is definable in an o-minimal expansion of the ordered real
+field. In every realization of the example the slopes along the two circuits are ordered as the abstract comparison
+of rounds requires. If all points of a block of rows were on one member of the family, functions from one finite
+list would connect the slopes at the two ends of each vertex, and the comparison excludes this.
 -/
 
 @[expose] public section
@@ -223,9 +224,9 @@ theorem measured {t : ℝ} {ht : 𝒯.config.Good t} {P : Fin 3 ⊕ 𝒯.Index �
 
 end Table
 
-/-- For a definable family of sets with empty interior and a length of the circuits there are parameters such that,
-in every realization of an example with these parameters, no member of the family contains all points of one block
-of consecutive rows. -/
+/-- For a family of plane sets with empty interior that is definable in an o-minimal expansion of the ordered real
+field, and for a length of the circuits, there are parameters such that, in every realization of an example with
+these parameters, no member of the family contains all points of one block of consecutive rows. -/
 theorem exists_block {L : FirstOrder.Language.{u, v}} [L.Structure ℝ]
     (hL : IsOMinimalRealFieldExpansion L) {m : ℕ} {T : Set (Fin m → ℝ)} {S : Set ((Fin m → ℝ) × Plane)}
     (hS : IsDefinableFamily L S) (hST : ∀ z ∈ S, z.1 ∈ T)

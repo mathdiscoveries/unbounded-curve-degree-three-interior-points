@@ -12,11 +12,12 @@ public import Mathlib.Order.Monotone.Union
 /-!
 # Bounded alternation, and lists of nondecreasing functions
 
-Two consequences of o-minimality are proved. First, along an increasing sequence of real numbers the truth
-values of finitely many definable conditions change a bounded number of times, uniformly in the parameters.
-Second, which is Lemma 2 of the written proof, a definable family of plane sets with empty interior has a
-finite list of definable families of nondecreasing functions such that every finite sequence in one of the sets
-that increases in both coordinates lies on the graphs of the functions for one choice of parameters.
+Two consequences of o-minimality are proved, for an o-minimal expansion of the ordered real field. First, along an
+increasing sequence of real numbers the truth values of finitely many definable conditions change a bounded number
+of times, uniformly in the parameters. Second, which is Lemma 2 of the written proof, a definable family of plane
+sets with empty interior has a finite list of definable families of nondecreasing functions such that every finite
+sequence in one of the sets that increases in both coordinates lies on the graphs of the functions for one choice of
+parameters.
 -/
 
 @[expose] public section
@@ -487,8 +488,9 @@ theorem finite_vertical {E : ℝ → ℝ → Prop} (hE : Def L fun v : Fin 2 →
   rw [hint] at this
   exact this
 
-/-- Lemma 2 of the written proof: a definable family of plane sets with empty interior has a finite list of
-definable families of nondecreasing functions through its increasing finite sets. -/
+/-- Lemma 2 of the written proof: a family of plane sets with empty interior that is definable in an o-minimal
+expansion of the ordered real field has a finite list of definable families of nondecreasing functions through its
+increasing finite sets. -/
 theorem hasMonotoneList [Finite α] {E : (α → ℝ) → ℝ → ℝ → Prop}
     (hE : Def L fun v : Option (Option α) → ℝ => E (fun a => v (some (some a))) (v (some none)) (v none))
     (hint : ∀ b, interior {p : ℝ × ℝ | E b p.1 p.2} = ∅) : HasMonotoneList L E := by

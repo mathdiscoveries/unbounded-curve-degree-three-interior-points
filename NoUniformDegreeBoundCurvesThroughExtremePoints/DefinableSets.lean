@@ -302,8 +302,8 @@ theorem IsOMinimalRealFieldExpansion.exists_choice (hL : IsOMinimalRealFieldExpa
   · have h := hsel (b ∘ e.symm) ⟨t, by simpa [S] using ht⟩
     simpa [S] using h
 
-/-- From the monotonicity theorem: off a finite set a definable function of one variable is continuous, and near
-each point it is nondecreasing or nonincreasing. -/
+/-- From the monotonicity theorem: outside a finite set, at every point the definable function of one variable is
+continuous and is nondecreasing or nonincreasing on some neighborhood of that point. -/
 theorem IsOMinimalRealFieldExpansion.exists_monotone_pieces (hL : IsOMinimalRealFieldExpansion L) {f : ℝ → ℝ}
     (hf : DefFun L fun x : Fin 1 → ℝ => f (x 0)) :
     ∃ F : Set ℝ, F.Finite ∧ ∀ x ∉ F, ContinuousAt f x ∧

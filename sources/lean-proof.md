@@ -3,7 +3,7 @@
 The section and lemma numbers are those of `proof.md`. All of the project's own declarations are in the
 namespace `NoUniformDegreeBoundCurvesThroughExtremePoints` (with nested sub-namespaces such as `Config`,
 `Table`, and `IsOMinimalRealFieldExpansion`), while the copied files in `OMinimal` use `Real.OMinimalStructure`,
-`FirstOrder.Language`, and `Set`, and those in `RealElimination` use `SPLP.RealElimination` and
+`FirstOrder.Language`, `Set` and `OrderIso`, and those in `RealElimination` use `SPLP.RealElimination` and
 `SPLP.RealElimination.Sturm`. The files named below are in the folder
 `NoUniformDegreeBoundCurvesThroughExtremePoints`.
 The three interior points are called centers, as in `proof.md`. In Lean they have the numbers `0`, `1`, `2` for
@@ -13,9 +13,9 @@ The three interior points are called centers, as in `proof.md`. In Lean they hav
 
 1. **The tools from o-minimality are proved.** Uniform finiteness of definable fibers, definable choice and the
    monotonicity theorem come from copied Lean code, which proves cell decomposition on the way. The proofs here
-   use these three results, with facts on finite unions of intervals, and not the cells themselves. The number of pairwise disjoint ordered intervals along a line on which the truth vector of finitely many
-   definable conditions differs at the two endpoints is bounded by the number of distinct change points, not by a
-   number of cells.
+   use these three results, with facts on finite unions of intervals, and not the cells themselves. For fixed parameters, the number of pairwise disjoint closed intervals `[a_i, b_i]` with `a_i < b_i` and
+   `b_i < a_{i+1}` on which the endpoint truth vectors of finitely many definable conditions differ is at most the
+   number of distinct change points.
 2. **Explicit places in place of generic choices.** The centers have the heights `1`, `2` and `2^(2L+4)`, not
    `1`, `2`, `3`. The factor of row `ρ` is `2 - 1/(ρ+1)`. Inside a cluster the nominal places are integers, and
    those at the two ends of an edge have different parity. The difference of two levels along an edge is that of the
@@ -63,7 +63,7 @@ The three interior points are called centers, as in `proof.md`. In Lean they hav
 | Higman's lemma for finite alphabets | `wellQuasiOrdered_sublist` in `Words.lean`, from Mathlib. |
 | Lemma 4 | `exists_two_starts` in `Words.lean`. `exists_two_starts_of_rows` is the version for infinitely many rows. |
 | The truth values of (6) and the number `J` | `exists_alternation_bound` in `MonotoneLists.lean` and, for the conditions (6), `exists_rounds` in `Rounds.lean`. |
-| The numbers of rounds, columns and offsets, (7) and (8) | `exists_block_size` in `Rounds.lean`. Every row has `4N` columns, whatever its size `m`. Column `j` of Lean stands for column `j/2` of the written proof, so a turn of the first circuit advances by `2` and a turn of the second by `2m - 1`. |
+| The numbers of rounds, columns and offsets, (7) and (8) | `exists_block_size` in `Rounds.lean`. Every row has `4N` columns, whatever its size `m`. Lean uses half-column units. For `0 ≤ j ≤ 4m - 2`, index `j` represents the written column `j/2`. The rest of the `4N` columns are extra. In Lean units a turn of the first circuit advances by `2` and a turn of the second by `2m - 1`. |
 
 ## Section 4
 
@@ -97,7 +97,7 @@ The three interior points are called centers, as in `proof.md`. In Lean they hav
 
 | Written proof | Lean |
 |---|---|
-| The constants `ε` and `H`, exact numbers of points | `exists_orderTypes_of_family` in `Obstruction.lean`, with `ε = 1/(2H)` and `H` the number `H_0` of points in a block. The written proof takes `H = 2H_0` and the same `ε`. |
+| The constants `ε` and `H`, exact numbers of points | `exists_orderTypes_of_family` in `Obstruction.lean`. Each proof uses `ε` equal to the reciprocal of twice its own block size. Lean takes its threshold `H` to be the size of one Lean block, and the written proof takes twice the written block size, `H = 2H_0`. |
 | The Tarski-Seidenberg theorem | `signRepresentation_project` in the copied folder `RealElimination`, and `hasSignRepresentation_of_definable` in `Semialgebraic.lean` for all first-order formulas. |
 | Semialgebraic sets are an o-minimal structure | `semialgebraic_isOMinimal`. |
 | Curves of degree at most `d` as one family | `exists_curve_family` in `Curves.lean`. |
@@ -106,7 +106,7 @@ The three interior points are called centers, as in `proof.md`. In Lean they hav
 | `d_k ≥ 2` | `two_le_degreeBound` in `Examples.lean`, by a triangle. |
 | `d_k = 2` for `k ≤ 2` and `d_k = ∞` for `k ≥ 3` | `degreeBound_eq`. |
 | No single algebraic curve for `k ≥ 3` | `no_universal_zeroSet`. |
-| Minimal failures | `exists_minimalFailure` in `MinimalFailures.lean`, for every condition that passes to marked restrictions. `large_minimal_degree_failures` and `large_minimally_uninscribable` apply it to the two conditions. |
+| Minimal failures | `exists_minimalFailure` in `MinimalFailures.lean`. It requires that the condition is inherited under marked embeddings, including removal of marks, and that it holds for every hull-marked type with at most two interior points. Starting with a type with three interior points that fails the condition and whose restrictions with at most `r` marks satisfy it, it yields a minimal failure with three interior points and more than `r` hull vertices. `large_minimal_degree_failures` and `large_minimally_uninscribable` apply it to the two conditions. |
 | Fewer extreme points on the circle, as allowed by Dobbins and Lee | `hereditary_markedDisk` in `MinimalFailures.lean`. `IsMinimalFailure` asks for all surviving marks on the circle, and the condition for fewer marks follows. |
 
 ## Theorem 1.2 of Dobbins and Lee

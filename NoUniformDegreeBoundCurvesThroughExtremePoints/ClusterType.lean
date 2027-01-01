@@ -12,11 +12,11 @@ public import NoUniformDegreeBoundCurvesThroughExtremePoints.Examples
 /-!
 # The order type of a configuration of clusters
 
-For valid finite data and sufficiently small positive `t`, a configuration of clusters is simple, all points
-other than the centers are extreme, and its signs depend only on the data; under the chord hypotheses of
-`hull_eq_range`, all three centers are interior so the extreme points are exactly the noncenters. If a restriction has the same signs as a
-configuration without vertical shifts, all its marked points can be placed on the parabola, which gives the
-marked disk condition.
+For valid finite data and sufficiently small positive `t`, a configuration of clusters is simple, all points other
+than the centers are extreme, and its signs depend only on the data; under the chord hypotheses of `hull_eq_range`,
+all three centers are interior so the extreme points are exactly the noncenters. If this holds and a restriction has
+the same signs as a configuration without vertical shifts, all its marked points can be placed on the parabola,
+which gives the marked disk condition.
 -/
 
 @[expose] public section
@@ -194,9 +194,10 @@ theorem hull_eq_range [Finite I] {t : ℝ} (h𝒞 : 𝒞.Valid) (ht : 𝒞.Good 
       linarith
   · exact iff_of_true (inr_mem_hull h𝒞 ht i) ⟨i, rfl⟩
 
-/-- Suppose the points of a restriction other than the centers have, with other places inside the clusters and
-without vertical shifts, the same orders from left to right and at the three centers. Then the restriction
-satisfies the marked disk condition. -/
+/-- Suppose the extreme points of a configuration are exactly the points other than the centers, and the points of a
+restriction other than the centers have, with other places inside the clusters and without vertical shifts, the
+same orders from left to right and at the three centers. Then the restriction satisfies the marked disk
+condition. -/
 theorem markedDisk_restrict [Finite I] {t : ℝ} (h𝒞 : 𝒞.Valid) (ht : 𝒞.Good t) (U : Set (Fin 3 ⊕ I))
     (hhull : (orderType h𝒞 ht).hull = Set.range (Sum.inr : I → Fin 3 ⊕ I))
     (𝒞' : Config {i : I // Sum.inr i ∈ U}) (h𝒞' : 𝒞'.Valid) (hlift : ∀ i, 𝒞'.lift i = 0)
@@ -280,8 +281,9 @@ theorem markedDisk_restrict [Finite I] {t : ℝ} (h𝒞 : 𝒞.Valid) (ht : 𝒞
       simp at hv'
     · simp only [e, pos, hlift, mul_zero, add_zero]
 
-/-- The same conclusion from a table of new places: points of one cluster keep their differences, and tied
-points have the same difference of places as they had of levels. -/
+/-- The same conclusion, again if the extreme points are exactly the points other than the centers, from a table of
+new places: points of one cluster keep their differences, and tied points have the same difference of places as they
+had of levels. -/
 theorem markedDisk_restrict_of_shift [Finite I] {t : ℝ} (h𝒞 : 𝒞.Valid) (ht : 𝒞.Good t) (U : Set (Fin 3 ⊕ I))
     (hhull : (orderType h𝒞 ht).hull = Set.range (Sum.inr : I → Fin 3 ⊕ I)) (w : I → ℝ)
     (hw : ∀ i j, 𝒞.base i = 𝒞.base j → w j - w i = 𝒞.shift j - 𝒞.shift i)

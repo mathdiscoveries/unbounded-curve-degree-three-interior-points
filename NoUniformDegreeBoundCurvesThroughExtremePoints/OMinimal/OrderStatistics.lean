@@ -203,7 +203,7 @@ noncomputable def orderStat {d : ℕ} (A' : Set (Fin (d + 1) → ℝ)) (i : ℕ)
 theorem orderStat_apply {d : ℕ} (A' : Set (Fin (d + 1) → ℝ)) (i : ℕ) (u : Fin d → ℝ) :
     orderStat A' i u = nthElem {y : ℝ | Fin.snoc u y ∈ A'} i := rfl
 
-/-! ### Definability of `orderStat`, `regLocus`, and `badLocus` -/
+/-! ### Definability of `orderStat` -/
 
 private lemma isDefinable_coord_le_coord (D : OMinimalStructure) {m : ℕ} (i j : Fin m) :
     D.IsDefinable {q : Fin m → ℝ | q i ≤ q j} :=
@@ -351,7 +351,7 @@ theorem IsDefinableFun.orderStat {D : OMinimalStructure} {d r : ℕ}
     · simp only [OMinimalStructure.orderStat, nthElem]
       congr 1; ext y; exact and_comm
 
-/-! ### Regular Fiber Locus and Unified Bad Locus -/
+/-! ### Regular Fiber Locus, Unified Bad Locus, and Their Definability -/
 
 /-- A point `z = (u, y) ∈ A'` with `u ∈ V` lies in `regLocus V A'` if for all sufficiently small
 `ε > 0`, every nearby fiber `u'` contains a unique point of `A'` within distance `ε` of `y`. -/
@@ -583,7 +583,7 @@ theorem locally_const_and_continuous_orderStat_of_notMem_badLocus {d : ℕ}
   obtain ⟨hy_mem, hy_lt, hy_cov⟩ := nthElem_spec hF₀_fin
   have hy_reg : ∀ i : Fin r, Fin.snoc u₀ (y i) ∈ regLocus V A' := fun i ↦
     hcl_reg (y i) (subset_closure (hy_mem i.val i.isLt))
-  -- Pick `η > 0` below all `ε₀(i)` and strictly less than `(y j - y i) / 3` for `i < j`.
+  -- Pick `η > 0` with `η ≤ ε₀ i` for all `i` and `η ≤ (y j - y i) / 3` for `i < j`.
   choose ε₀ hε₀_pos hε₀_spec using fun i : Fin r ↦ (hy_reg i).2.2
   obtain ⟨δV, hδV_pos, hδV_sub⟩ := Metric.isOpen_iff.mp hVo u₀ hu₀V
   let Sη : Finset ℝ :=
@@ -733,7 +733,7 @@ theorem locally_const_and_continuous_orderStat_of_notMem_badLocus {d : ℕ}
     have h1 := (hspec u' hu').2 ⟨i, hi⟩
     simpa only [Real.dist_eq, y] using h1.trans_le (min_le_left ε η)
 
-/-! ### Nowhere-Density of `badLocus` -/
+/-! ### Empty Interior of `badLocus` -/
 
 /-- For definable `V` and `A'` with finite fibers of `A'` over `V`, under open splitting (from
 `(I_d)`) and generic continuity (from `(II'_d)`), the unified bad locus `badLocus V A'` has empty interior. -/
@@ -795,8 +795,8 @@ theorem interior_badLocus_eq_empty {D : OMinimalStructure} {d : ℕ}
   obtain ⟨W₂, hW₂_open, hW₂_ne, hW₂_def, hW₂_sub, hcase_in⟩ :=
     hopen_split hW₁_open hW₁_ne hW₁_def hE_in_def
   -- Helper: given definable `B ⊆ A'` whose fiber over every `u ∈ W₂` avoids `h u`, obtain a
-  -- nonempty open `W₄ ⊆ W₂` and `c > 0` separating `B` from `h u` by `> c / 2` on `W₄`
-  -- (or `B` has empty fibers on `W₃ ⊆ W₂`).
+  -- ball `ball u₀ δ ⊆ W₂` with `u₀ ∈ W₂`, `δ > 0`, and `c > 0` with `c < |y - h u|` for all `u` in
+  -- the ball and all `y` in the fiber of `B` over `u` (vacuous where that fiber is empty).
   have hsep : ∀ (B : Set (Fin (d + 1) → ℝ)), D.IsDefinable B → B ⊆ A' →
       (∀ u ∈ W₂, Fin.snoc u (h u) ∉ B) →
       ∃ (u₀ : Fin d → ℝ) (δ c : ℝ), u₀ ∈ W₂ ∧ 0 < δ ∧ 0 < c ∧ Metric.ball u₀ δ ⊆ W₂ ∧

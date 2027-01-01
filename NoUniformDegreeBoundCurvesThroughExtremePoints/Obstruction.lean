@@ -10,9 +10,10 @@ public import NoUniformDegreeBoundCurvesThroughExtremePoints.SampleSlopes
 /-!
 # The obstruction for a definable family
 
-Many disjoint blocks of rows and a few further points give an example with any sufficiently large number of
-extreme points. Every member of the family misses a point of each block, hence a fixed fraction of all extreme
-points, and the small restrictions satisfy the marked disk condition.
+The family consists of plane sets with empty interior and is definable in an o-minimal expansion of the ordered
+real field. Many disjoint blocks of rows and a few further points give an example with any sufficiently large
+number of extreme points. Every member of the family misses a point of each block, hence a fixed fraction of all
+extreme points, and the small restrictions satisfy the marked disk condition.
 -/
 
 @[expose] public section
