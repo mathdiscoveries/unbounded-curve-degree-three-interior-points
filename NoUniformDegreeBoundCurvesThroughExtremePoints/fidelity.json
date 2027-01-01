@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "8cbc02468fc7b80b1d0ffc595e7b1c858293abb7da78e9c315729812634d2e27",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 745,
+    "compared_theorems": 9,
+    "supporting": 736,
+    "note": "NoUniformDegreeBoundCurvesThroughExtremePoints/Verify.lean runs #print axioms on 745 declarations: the 9 library theorems that prove the statements compared in Challenge.lean and 736 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "There are a real ε>0 and a positive integer H, depending only on the fixed family and r, such that for every integer h≥H there exists a simple realizable planar order type with exactly h extreme points and exactly three interior points satisfying both properties below. [...] In particular, for every integer d≥2 both properties hold with constants depending only on d,r and with the first bound simultaneous over the zero sets of all nonzero real bivariate polynomials of total degree at most d. We have d_0=d_1=d_2=2 and d_k=∞ for every integer k≥3. For every integer d≥2 there are arbitrarily large simple realizable planar order types with exactly three interior points minimal for failure of the degree-d condition. There are also arbitrarily large minimally uninscribable simple realizable planar order types with exactly three interior points. [Theorem context: The conjunction of the statements of definable_family_obstruction, polynomial_obstruction, degreeBound_eq, large_minimal_degree_failures and large_minimally_uninscribable.]",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions",
+      "lean_statement_sha256": "ac3374007dc1c95ccd089bdaea051a6f3a02052a0312a7183bbb851e6ca24c2a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions is the exact five-part conjunction of NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction, NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction, NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq, NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures, and NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable, proved with no cited external theorem as a hypothesis. As specified in the informal claim ledger, the definable-family conjunct takes the empty-interior hypothesis directly via NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion and NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "The three-interior-point theorem answers Dobbins and Lee's Questions 1.6 and 4.3 negatively by proving that no degree bound suffices for the extreme points and that minimally uninscribable types have unbounded size even with just three interior points. [Theorem context: The conjunction of the statements of definable_family_obstruction, polynomial_obstruction, degreeBound_eq, large_minimal_degree_failures and large_minimally_uninscribable.]",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions",
+      "lean_statement_sha256": "ac3374007dc1c95ccd089bdaea051a6f3a02052a0312a7183bbb851e6ca24c2a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The third conjunct of NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions proves NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound k = ⊤ for every k ≥ 3 (so no finite degree bound suffices, answering Question 1.6 negatively), and the fifth conjunct proves that for every natural number n there exists a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with at least n extreme points, exactly 3 interior points, and NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (answering Question 4.3 negatively), with no cited external theorem assumed."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "There are a real ε>0 and a positive integer H, depending only on the fixed family and r, such that for every integer h≥H there exists a simple realizable planar order type with exactly h extreme points and exactly three interior points satisfying both properties below. 1. In every realization, for every a∈T, at most (1-ε)h extreme points lie in S_a. 2. Every restriction retaining at most r original extreme points satisfies the marked disk condition. [Theorem context: Fix an o-minimal expansion of the ordered real field, r >= 1, and a definable family of plane sets S_a, a in T, with empty interior. There are eps > 0 and an integer H > 0 such that for every h >= H some simple realizable planar order type has exactly h extreme and three interior points, in every realization at most (1 - eps) h extreme points lie in S_a for each a in T, and every restriction that keeps at most r of the original extreme points satisfies the marked disk condition.]",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+      "lean_statement_sha256": "b6309d40d71bd0d06fc56817f2371a0f81cf5cd94f177c2069ab2e814449201b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.definable_family_obstruction_nonvacuous",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction matches every quantifier, hypothesis, and consequent verbatim: for any o-minimal real-field expansion (NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion), r ≥ 1, m ≥ 0, definable T, and definable family S (NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily) over T with empty-interior fibers, it produces ε > 0 and H > 0 depending only on the structure, r, m, T, and S such that every h ≥ H yields a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with h extreme points, 3 interior points, at most (1 - ε) * h extreme points in each fiber in every realization, and NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk on every NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.restrict keeping at most r original extreme points. Nonvacuity is witnessed by NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.definable_family_obstruction_nonvacuous."
+    },
+    {
+      "id": "C4",
+      "is_main": false,
+      "informal_statement": "Every realization has at least εh extreme points outside each S_a. [Theorem context: Fix an o-minimal expansion of the ordered real field, r >= 1, and a definable family of plane sets S_a, a in T, with empty interior. There are eps > 0 and an integer H > 0 such that for every h >= H some simple realizable planar order type has exactly h extreme and three interior points, in every realization at most (1 - eps) h extreme points lie in S_a for each a in T, and every restriction that keeps at most r of the original extreme points satisfies the marked disk condition.]",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+      "lean_statement_sha256": "b6309d40d71bd0d06fc56817f2371a0f81cf5cd94f177c2069ab2e814449201b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.definable_family_obstruction_nonvacuous",
+      "justification": "In NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction, NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.hull is finite of exact cardinality h, so having at most (1 - ε) * h extreme points in S_a is algebraically equivalent to having at least ε * h extreme points outside S_a (and NoUniformDegreeBoundCurvesThroughExtremePoints.exists_orderTypes_of_family in NoUniformDegreeBoundCurvesThroughExtremePoints/Obstruction.lean proves the inequality directly from the lower bound on misses)."
+    },
+    {
+      "id": "C5",
+      "is_main": false,
+      "informal_statement": "For r >= 1 and d >= 2 there are eps > 0 and an integer H > 0 such that for every h >= H some simple realizable planar order type has exactly h extreme and three interior points, in every realization at most (1 - eps) h extreme points lie on the zero set of any nonzero real polynomial of total degree at most d, and every restriction that keeps at most r of the original extreme points satisfies the marked disk condition.",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction",
+      "lean_statement_sha256": "bc476a101841670d69f0a8095b416458108ebf5dcf1bf0e594a43098661844c0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.polynomial_obstruction_nonvacuous",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction quantifies over all r ≥ 1 and d ≥ 2, chooses ε > 0 and H > 0 depending only on r and d, and for every h ≥ H gives a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with h extreme points and 3 interior points such that in every realization every nonzero bivariate real polynomial of total degree at most d has at most (1 - ε) * h extreme points in NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f and every restriction keeping at most r original extreme points satisfies NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk. Nonvacuity is witnessed by NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.polynomial_obstruction_nonvacuous."
+    },
+    {
+      "id": "C6",
+      "is_main": false,
+      "informal_statement": "We have d_0=d_1=d_2=2 and d_k=∞ for every integer k≥3.",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq",
+      "lean_statement_sha256": "05f9d81e244bc9c0f1a55d9e47361507cc4883c15edc7dc5f905dfa8a7a88d93",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq proves NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound k = if k ≤ 2 then 2 else ⊤ for every k : ℕ, where NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound uses sInf in ℕ∞ (with sInf ∅ = ⊤) over degrees d uniformly sufficient for NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree d on all NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with at most k interior labels. Both the realization and the polynomial may depend on the order type, and the k ≤ 2 upper bound is proved from scratch via NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_le_two."
+    },
+    {
+      "id": "C7",
+      "is_main": false,
+      "informal_statement": "For every integer d≥2 there are arbitrarily large simple realizable planar order types with exactly three interior points minimal for failure of the degree-d condition.",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures",
+      "lean_statement_sha256": "e16fd363007c536a8baf5e59615175e2a698e420802cb921412d933181fc6b53",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.large_minimal_degree_failures_nonvacuous",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures proves that for every d ≥ 2 and every n : ℕ there exists a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with at least n extreme points, exactly 3 interior points, and NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure (NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree d) X. Nonvacuity is witnessed by NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.large_minimal_degree_failures_nonvacuous."
+    },
+    {
+      "id": "C8",
+      "is_main": false,
+      "informal_statement": "There are also arbitrarily large minimally uninscribable simple realizable planar order types with exactly three interior points.",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable",
+      "lean_statement_sha256": "cc55355b8602b0b3afc22e03ed2f0da104324751170bd243cc12ca3f4c2d0b2d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable proves that for every n : ℕ there exists a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with at least n extreme points, exactly 3 interior points, and NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk X, capturing minimal uninscribability over all proper marked restrictions."
+    },
+    {
+      "id": "C9",
+      "is_main": false,
+      "informal_statement": "Thus hull vertices are intrinsic.",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff",
+      "lean_statement_sha256": "c014325093831ff1df8e01d866e5a38d26fb6f861bba2b2900f1a73c0939e7df",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.mem_hull_iff_nonvacuous",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.hull is defined as the set of labels mapping to extreme points of the real convex hull in every realization, and NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff proves that membership in NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.hull is equivalent to being an extreme point in any single realization P satisfying NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P. Nonvacuity is witnessed by NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.mem_hull_iff_nonvacuous."
+    },
+    {
+      "id": "C10",
+      "is_main": false,
+      "informal_statement": "For every nonzero real polynomial f in two variables there is a simple realizable planar order type with exactly three interior points such that in every realization some extreme point is not on the zero set of f.",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet",
+      "lean_statement_sha256": "b44fde004de3f2803e7aea52c671573c65b13aef422a9620492392ebc1703ed0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.no_universal_zeroSet_nonvacuous",
+      "justification": "Every proper algebraic zero locus in the real plane is contained in NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f for some nonzero bivariate polynomial f, and NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet constructs for every nonzero f a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with exactly 3 interior labels (hence at most k for every k ≥ 3) such that every realization has an extreme point outside NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f. Nonvacuity is witnessed by NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.no_universal_zeroSet_nonvacuous."
+    },
+    {
+      "id": "S1",
+      "is_main": false,
+      "informal_statement": "Every simple order type with at most 2 interior points is inscribable.",
+      "lean_theorem": "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two",
+      "lean_statement_sha256": "d3f5a0ecba33da7f191523e96bb6eb0e2fa417da3fb64e2ebcd565488ef39e62",
+      "fidelity": "exact",
+      "counts_as_lean": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.markedDisk_of_interior_le_two_nonvacuous",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two proves from scratch (with no cited external theorem as a hypothesis) that every NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType with at most two interior labels satisfies NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk applied to NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.markHull, matching Theorem 1.2 of Michael Gene Dobbins and Seunghun Lee, Inscribable order types (arXiv:2206.01253v2), where all points lie in the closed disk by convexity. Nonvacuity is witnessed by NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.markedDisk_of_interior_le_two_nonvacuous. Because the informal claim ledger explicitly designates this theorem as a supporting prior-work result rather than a claim of the finding, counts_as_lean is false."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.restrict",
+      "kind": "shadows_library_name",
+      "justification": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.restrict is scoped inside the NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType namespace for projection dot notation on marked order types and causes no ambiguity or shadowing hazard with Set.restrict."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+      "kind": "junk_value_api",
+      "justification": "Every Set.ncard in NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction counts a subset of X.Label for a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType X, which carries X.finite : Finite X.Label; every counted set is finite, so Set.ncard never takes its infinite-set zero value."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+      "kind": "nat_truncating_sub",
+      "justification": "The expression (1 - ε) * h in NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction has ε : ℝ, so subtraction is real subtraction in ℝ rather than truncating natural-number subtraction."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound",
+      "kind": "junk_value_api",
+      "justification": "In NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound, Set.ncard is applied to X.interiorLabels where X.Label is finite, so it returns exact finite cardinality; InfSet.sInf on ℕ∞ intentionally maps the empty set to ⊤ to encode d_k = ∞ and returns the least sufficient degree in ℕ when nonempty."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures",
+      "kind": "junk_value_api",
+      "justification": "Every Set.ncard in NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures is applied to X.hull or X.interiorLabels of a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType X whose label type X.Label is finite, so Set.ncard always equals exact finite cardinality."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable",
+      "kind": "junk_value_api",
+      "justification": "Every Set.ncard in NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable is applied to X.hull or X.interiorLabels of a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType X whose label type X.Label is finite, so Set.ncard always equals exact finite cardinality."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two",
+      "kind": "junk_value_api",
+      "justification": "Set.ncard in NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two is applied to X.interiorLabels of a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType X whose label type X.Label is finite, so Set.ncard always equals exact finite cardinality."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet",
+      "kind": "junk_value_api",
+      "justification": "Set.ncard in NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet is applied to X.interiorLabels of a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType X whose label type X.Label is finite, so Set.ncard always equals exact finite cardinality."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction",
+      "kind": "junk_value_api",
+      "justification": "Every Set.ncard in NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction counts a subset of X.Label for a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType X whose label type X.Label is finite, so Set.ncard always equals exact finite cardinality."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction",
+      "kind": "nat_truncating_sub",
+      "justification": "The expression (1 - ε) * h in NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction has ε : ℝ, so subtraction is real subtraction in ℝ rather than truncating natural-number subtraction."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions",
+      "kind": "junk_value_api",
+      "justification": "Every Set.ncard in NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions counts a subset of X.Label for a NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType X whose label type X.Label is finite, so Set.ncard always equals exact finite cardinality."
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions",
+      "kind": "nat_truncating_sub",
+      "justification": "The expressions (1 - ε) * h in NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions have ε : ℝ, so subtraction is real subtraction in ℝ rather than truncating natural-number subtraction."
+    }
+  ],
+  "shipped_source_files": 67
+}

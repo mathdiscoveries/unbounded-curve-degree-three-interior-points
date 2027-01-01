@@ -1,0 +1,106 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "2d5381b0e2003fd228bbe561f2af01d1c8478c106dde7bbb19165d6937131465",
+    "lake-manifest.json": "31bc4215b0541540455f52d10731cf3167775855710fdd97a08190563473f81f",
+    "lakefile.toml": "9c9698b5239ce6d30d352391dd10cbc97cbee04d9299df7ff3ad638d768a15b6",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "9c617587aecf192ef6bc1db1b3fef2a6dd068e7aa7d8c85e5775f66b948979a6",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.restrict",
+        "details": [
+          "Set.restrict"
+        ],
+        "kind": "shadows_library_name"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound",
+        "details": [
+          "InfSet.sInf",
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction": "∃ (L : FirstOrder.Language) (inst : L.Structure ℝ) (_ : NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion L) (r : ℕ) (_ : 1 ≤ r) (m : ℕ) (T : Set (Fin m → ℝ)) (S : Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)) (_ : Set.univ.Definable L T) (_ : NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily L S) (_ : ∀ z ∈ S, z.1 ∈ T) (_ : ∀ a ∈ T, interior {p : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane | (a, p) ∈ S} = ∅), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq": "∃ (k : ℕ), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures": "∃ (d : ℕ) (_ : 2 ≤ d) (n : ℕ), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable": "∃ (n : ℕ), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two": "∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) (_ : X.interiorLabels.ncard ≤ 2), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff": "∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) (_ : NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P) (v : X.Label), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet": "∃ (f : MvPolynomial (Fin 2) ℝ) (_ : f ≠ 0), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction": "∃ (r : ℕ) (d : ℕ) (_ : 1 ≤ r) (_ : 2 ≤ d), True",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction": "b6309d40d71bd0d06fc56817f2371a0f81cf5cd94f177c2069ab2e814449201b",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq": "05f9d81e244bc9c0f1a55d9e47361507cc4883c15edc7dc5f905dfa8a7a88d93",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures": "e16fd363007c536a8baf5e59615175e2a698e420802cb921412d933181fc6b53",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable": "cc55355b8602b0b3afc22e03ed2f0da104324751170bd243cc12ca3f4c2d0b2d",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two": "d3f5a0ecba33da7f191523e96bb6eb0e2fa417da3fb64e2ebcd565488ef39e62",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff": "c014325093831ff1df8e01d866e5a38d26fb6f861bba2b2900f1a73c0939e7df",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet": "b44fde004de3f2803e7aea52c671573c65b13aef422a9620492392ebc1703ed0",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction": "bc476a101841670d69f0a8095b416458108ebf5dcf1bf0e594a43098661844c0",
+      "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions": "ac3374007dc1c95ccd089bdaea051a6f3a02052a0312a7183bbb851e6ca24c2a"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "NoUniformDegreeBoundCurvesThroughExtremePoints"
+}

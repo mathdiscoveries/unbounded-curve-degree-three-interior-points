@@ -1,0 +1,140 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Unbounded curve degree with three interior points",
+  "description": "A simple order type records whether each triple of finitely many labeled points in the plane, no three collinear, turns left or right. The extreme points are the vertices of the convex hull, and the others are interior. For order types with at most k interior points, Dobbins and Lee asked whether the extreme points can always lie on an algebraic curve of some bounded degree d_k. They also asked whether only finitely many with three interior points are minimally uninscribable. We prove that both answers are no: d_k is infinite for every k >= 3, and there are arbitrarily large minimally uninscribable order types with exactly three interior points. More generally, for a definable family of plane sets with empty interior in an o-minimal expansion of the real field, there are order types with three interior points such that every realization has a fixed fraction of its extreme points outside each set of the family. Lean proves 9 of 9 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "order types",
+    "convex position",
+    "inscribable configurations",
+    "algebraic curves",
+    "o-minimal structures",
+    "minimal obstructions",
+    "math.MG",
+    "math.CO",
+    "math.LO",
+    "MSC 2020: 52C35",
+    "MSC 2020: 52C40",
+    "MSC 2020: 03C64",
+    "MSC 2020: 14P10"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25856617",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/unbounded-curve-degree-three-interior-points",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/google-deepmind/formal-papers",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/xttglobal/entropy-cone-not-semialgebraic",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/artie2000/real_closed_field",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2206.01253",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1812.01595",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.32426",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://wp.math.berkeley.edu/model-theory/2024/10/30/cell-decomposition/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://zbmath.org/0953.03045",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1090/S0002-9947-1986-0833697-X",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9947-1986-0833698-1",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.math.ens.psl.eu/~odegaay/Freiburg.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://zbmath.org/0912.14023",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1112/plms/s3-2.1.326",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1210.3117",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.24692257",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01160956",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1712.02149",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1910.05241",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1508.03537",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

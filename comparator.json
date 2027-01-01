@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable",
+    "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,1341 @@
+'NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SPLP.RealElimination.FiniteListFamily.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.FiniteListFamily.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.specializeLast_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.rational_specializeLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.signRepresentation_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.monicRemainderFuel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.divisionStep_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.monicRemainderFuel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.remainder_eq_normalized_fuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.familyProduct_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.member_eval_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sign_constant_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.family_signs_constant_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.surrounding_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.derivative_ne_zero_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PolynomialSignDomain.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PolynomialSignDomain.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PolynomialSignDomain.biUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PolynomialSignDomain.iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PolynomialSignDomain.iInter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PolynomialSignDomain.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.HasSignRepresentation.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.HasSignRepresentation.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.HasSignRepresentation.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.HasSignRepresentation.inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.HasSignRepresentation.compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sturmSeqFuel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sturmSeqFuel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sturmSeqFuel_eq_of_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.tarskiQuery_eq_fuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.eventually_positiveTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.eventually_negativeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.positiveTail_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.negativeTail_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.criticalPolynomial_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.root_criticalPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.derivative_root_criticalPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.signs_tail_or_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.exists_sign_condition_iff_tails_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.rationalSign_eq_sturm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.tarskiQuery_eq_remainder_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.selector_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sign_exponentPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.pattern_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.patternCount_eq_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.exists_root_pattern_iff_count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.familyProduct_eq_ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.nonzero_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.critical_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.exponent_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.pattern_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sign_sturmSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sign_positiveInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.sign_negativeInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.C_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.division_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.remainderFuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.degree_le_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.degree_eq_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.zero_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.nonzero_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.leadingCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.degree_le_degree_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.X_pow_degree_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.root_sign_feasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.rational_sign_feasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.zero_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.positive_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.negative_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.sign_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.sign_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.PiecewiseRational.sturmSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.positiveInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.negativeInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.positiveInfinity_list_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.negativeInfinity_list_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.rational_seqVarR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.rational_sturmSeqFuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.RationalPolynomial.tarskiQuery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.changesAfter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.seqVar_zero_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.changesAfter_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.rational_changesAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.rational_seqVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cross_no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cauchyIndex_poly_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cauchyIndex_smult_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.variation_mult_pos1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.variation_mult_pos2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.variation_mult_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.variation_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.variation_mult_neg_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_z_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_z_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_inverse_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_inverse_add_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cindex_poly_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_smult_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_not_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_z1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_z2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_1_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.jump_poly_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.eventually_at_right_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.eventually_at_right_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.eventually_at_right_equiv'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.eventually_subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_smult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sign_r_pos_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.no_zero_in_sturmSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.seqVarSgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.smod_nil_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.smods_s_0_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.smods_s_0_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.seqVarSturm_ab_z_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.seqVarSturm_ab_z_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cauchyIndex_poly_taq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.changes_itv_smods_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cauchyIndex_sturmSeq_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cauchyIndex_poly_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.changes_smods_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.changes_itv_smods_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.cauchyIndex_sturmSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sturm_tarski_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.seq_sgn_pos_inf_seqEvalSgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.seq_sgn_neg_inf_seqEvalSgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sturm_tarski_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.real_intermediate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.or_neg_of_mul_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sgn_sgn_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sgn_sgn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sgn_sgn_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.rootsInIntervalZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.rootsInSet_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.rootsInSet_cup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.sgn_inf_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.next_non_root_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.last_non_root_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.intermediate_value_property'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.intermediate_value_property'_ioo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.intermediate_value_property_ioo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.exists_root_ioo_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.not_eq_pos_or_neg_iff_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.derivative_ne_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.rolle_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.mean_value_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.exists_deriv_eq_slope_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.eval_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.eval_non_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.mul_C_eq_root_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.div_rem_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.mul_cancel'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.mod_eq_sub_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.mod_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.X_sub_C_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.rootsInInterval_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.neg_neg_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.mod_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.bound_sgn_pos_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.bound_sgn_neg_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.root_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.root_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.root_list_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SPLP.RealElimination.Sturm.root_list_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.Definable₁.isFiniteUnionOfPointsAndIntervals' depends on axioms: [propext, Quot.sound]
+'FirstOrder.Language.infinite_iff_exists_Ioo_subset_of_definable₁' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.exists_isLUB_of_definable₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.exists_isGLB_of_definable₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.not_exists_definable₁_open_partition_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.restrict_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.exists_cellPartition_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.exists_uniform_connectedComponent_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.squash_mem_Ioo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.unsquash_squash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.squash_unsquash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.strictMono_squash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.strictMonoOn_unsquash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.contDiffOn_unsquash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.continuousOn_unsquash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.squash_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.unsquash_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.squash_unary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.contDiff_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.preimage_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.unsquash_unary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.append_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.init_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.append_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.band_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.band_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.dim_nil' does not depend on any axioms
+'Real.OMinimalStructure.CellType.dim_graph' does not depend on any axioms
+'Real.OMinimalStructure.CellType.dim_band' does not depend on any axioms
+'Real.OMinimalStructure.CellType.dim_le' does not depend on any axioms
+'Real.OMinimalStructure.CellType.dim_allBand' does not depend on any axioms
+'Real.OMinimalStructure.CellType.eq_allBand_of_dim_eq' depends on axioms: [propext, Quot.sound]
+'Real.OMinimalStructure.CellType.openProj_snoc_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.openProj_snoc_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.openProj_graph_eq_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.openProj_band_eq_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.contDiff_openProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.continuous_openProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.isDefinableMap_openProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.coordIdx_allBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.CellType.dim_leftPrefix_add_rightSuffix' depends on axioms: [propext]
+'Real.OMinimalStructure.CellType.openProj_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsCellFunOn.of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsCellFunOn.continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsCellFunOn.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isDefinable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.exists_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isOpen_openProj_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isPathConnected_openProj_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isPathConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isCellFunOn_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isCellFunOn_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isOpen_of_dim_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.interior_closure_eq_empty_of_dim_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.exists_mem_sdiff_biUnion_of_interior_closure_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.IsSmoothCellPartition.exists_open_cell_subset_of_isOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.image_param_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isCellFunOn_fiber_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.fiber_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.isSmoothCell_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsSmoothCell.exists_band_partition_over_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.exists_Ioo_subset_of_mem_closure_sdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.splitLeft_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.splitRight_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.append_splitLeft_splitRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.iInter_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.biUnion_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.forall_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.preimage_splitLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.preimage_splitRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.coord_eq_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.fiber_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.graph_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.preimage_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.le_fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.dist_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.closure_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.interior_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.frontier_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.infDist_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.continuousWithinAt_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.exists_definableMap_skolem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.exists_definableFun_skolem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.hasPartialDerivAt_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.differentiableAt_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.partialDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.finite_not_differentiableAt_of_isDefinableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.mem_dcl_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsOpenIntervalOrRay.ordConnected' depends on axioms: [propext, Quot.sound]
+'Set.IsOpenIntervalOrRay.isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.mem_interior_iff_exists_isOpenIntervalOrRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.finite_sdiff_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.finite_closure_sdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.finite_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.DefinableFun.definable_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.DefinableFun.definable_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definable_lt_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definable₁_Icc_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.Definable₁.finite_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definable₁_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.isOpenIntervalOrRay_iff' depends on axioms: [propext]
+'Set.IsOpenIntervalOrRay.empty' depends on axioms: [propext]
+'Set.IsOpenIntervalOrRay.univ' depends on axioms: [propext]
+'Set.IsOpenIntervalOrRay.Iio' depends on axioms: [propext]
+'Set.IsOpenIntervalOrRay.Ioi' depends on axioms: [propext]
+'Set.IsOpenIntervalOrRay.Ioo' depends on axioms: [propext]
+'Set.IsOpenIntervalOrRay.inter' depends on axioms: [propext, Quot.sound]
+'OrderIso.isOpenIntervalOrRay_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderIso.isOpenIntervalOrRay_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderIso.isOpenIntervalOrRay_preimage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.isOpenIntervalOrRay_preimage_ofDual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.isFiniteUnionOfPointsAndIntervals_iff' depends on axioms: [propext]
+'Set.IsFiniteUnionOfPointsAndIntervals.of_isOpenIntervalOrRay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.Iio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.biInter_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderIso.isFiniteUnionOfPointsAndIntervals_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderIso.isFiniteUnionOfPointsAndIntervals_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderIso.isFiniteUnionOfPointsAndIntervals_preimage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.isFiniteUnionOfPointsAndIntervals_preimage_ofDual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.exists_Ici_or_Ioi_of_isUpperSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.exists_Iic_or_Iio_of_isLowerSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Set.IsFiniteUnionOfPointsAndIntervals.infinite_iff_exists_Ioo_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Set.isConstOrStrictMonoOn_iff' does not depend on any axioms
+'Set.IsConstOrStrictMonoOn.const' does not depend on any axioms
+'Set.IsConstOrStrictMonoOn.strictMonoOn' does not depend on any axioms
+'Set.IsConstOrStrictMonoOn.strictAntiOn' does not depend on any axioms
+'Set.IsConstOrStrictMonoOn.mono' does not depend on any axioms
+'Set.IsConstOrStrictMonoOn.monotoneOn_or_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsMonotonicityPartition.finite_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsMonotonicityPartition.isOpenIntervalOrRay_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsMonotonicityPartition.eq_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsMonotonicityPartition.subset_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsMonotonicityPartition.isConstOrStrictMonoOn_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Set.IsContinuousMonotonicityPartition.isMonotonicityPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Set.IsContinuousMonotonicityPartition.continuousOn_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definable₂_graph_iff_definableFun' depends on axioms: [propext, Quot.sound]
+'FirstOrder.Language.definable₁_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definable₁_isOpenIntervalOrRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.dual_bridge_img_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.dual_bridge_lub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.dual_bridge_glb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.subset_or_disjoint_of_disjoint_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.finite_not_continuousWithinAt_of_monotoneOn_definableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.finite_not_continuousWithinAt_of_monotoneOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.finite_not_continuousAt_on_of_monotoneOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.finite_not_continuousWithinAt_of_antitoneOn_definableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.finite_not_continuousWithinAt_of_antitoneOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.finite_not_continuousAt_on_of_antitoneOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.exists_isContinuousMonotonicityPartition_of_definableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.finite_not_continuousAt_of_definableFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.exists_isMonotonicityPartition_of_definableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.strictMonoOn_of_local_up_up_isOpenIntervalOrRay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.exists_const_or_injOn_Ioo_of_definableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.exists_strictMonoOn_or_strictAntiOn_Ioo_of_injOn_definableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.exists_isConstOrStrictMonoOn_Ioo_of_definableFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.nthElem_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.nthElem_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.nthElem_eq_of_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.orderStat_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.orderStat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.regLocus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.badLocus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.locally_const_and_continuous_orderStat_of_notMem_badLocus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.interior_badLocus_eq_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.eq_const_of_locally_const_on_isConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FirstOrder.Language.midpointEndpointSelector_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.midpointEndpointSelector_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definableFun_add_of_definableFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definableFun_sub_of_definableFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.definableFun_midpointEndpointSelector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.exists_definableFun_skolem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOrder.Language.exists_definableMap_skolem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.sdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.exists_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.forall_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.exists_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.lt_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.le_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.eq_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.poly_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.poly_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.const_lt_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.coord_lt_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.const_le_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.preimage_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinable.isFiniteUnionOfPointsAndIntervals_fin_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Real.OMinimalStructure.definable_lang_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.isDefinableFun_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.definable_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.OMinimalStructure.IsDefinableFun.comp_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes.sign_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes.sign_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes.det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.mem_convexHull_of_insideTriangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.insideTriangle_of_mem_convexHull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.mem_extremePoints_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.mem_extremePoints_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.extreme_iff_not_insideTriangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff_not_insideTriangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.HasSignRepresentation.preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.HasSignRepresentation.reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.HasSignRepresentation.exists_snoc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.definable_of_hasSignRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.term_realize_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.boundedFormula_hasSignRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.hasSignRepresentation_of_definable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.isFiniteUnionOfIntervals_of_hasSignRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.semialgebraic_isOMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.exBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.exFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Def.subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.DefFun.var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.DefFun.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.DefFun.subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.DefFun.preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.DefFun.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.DefFun.ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.DefFun.of_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.OrdConnected.isFiniteUnionOfPointsAndIntervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsFiniteUnionOfIntervals.isFiniteUnionOfPointsAndIntervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.exists_ncard_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.exists_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.exists_monotone_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.readWord_add' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.readWord_congr' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.readWord_sublist' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.wellQuasiOrdered_sublist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.WellQuasiOrdered.exists_finite_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_two_starts_of_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_two_starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.changesAt_iff_mem_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.inter_frontier_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_changesAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.def_changesAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.finite_changesAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.fiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.finite_changesAt_fiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.exists_alternation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.monotoneOn_Icc_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.antitoneOn_Icc_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsIncreasing.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsIncreasing.injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.HasMonotoneList.of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.HasMonotoneList.of_ncard_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.monotone_clamped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.clamped_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.hasMonotoneList_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.exists_graph_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.finite_vertical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.hasMonotoneList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.slopeAt_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.normSq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.slopeAt_lt_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet_eq_zero_of_slopeAt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.continuous_orientDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.interior_slopes_eq_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_slope_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.run_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_rounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Measured.run_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_block_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet_diskMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.sign_orientDet_diskMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.diskMap_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.diskMap_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_parabola' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.alternating_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes.alternating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Alternating.self_neg_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Alternating.right_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Alternating.left_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Alternating.outer_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Alternating.ext_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Alternating.ext_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Alternating.ne_zero_sum' does not depend on any axioms
+'NoUniformDegreeBoundCurvesThroughExtremePoints.insideTriangle_of_views' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.eventually_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.continuous_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.abscissa_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.abscissa_sub_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.Valid.shift_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.Valid.side_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.tie_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.Valid.view_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.eventually_sign_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.eventually_sign_view' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.eventually_sign_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.sign_three_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.eventually_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.Valid.exists_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.Good.ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.Good.injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.realizes_orderType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.inr_mem_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.inl_notMem_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.hull_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.markedDisk_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.markedDisk_restrict_of_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.sign_partner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.partner_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.slope_lt_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.slope_lt_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Config.slope_lt_tie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.coord_le' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstColor_le' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.place' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstCoord_last' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstCoord_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstColor_succ' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstCoord_inj' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstCoord_swap_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstCoord_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.firstCoord_edge_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.color_false' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.color_true' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.coord_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.color_succ' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.color_zero' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.color_one' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.color_last' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.coord_zero' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.coord_length' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.coord_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.coord_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.one_le_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.scale_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.scale_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.scale_mul_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.scale_mul_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.scale_mul_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_of_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_of_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_neg_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.eq_zero_of_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.edge₁_mem' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.expo_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.expo_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_tie_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.center_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.center_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.center_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.center_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.two_lt_center_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.center_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.one_lt_center_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.len_eq' does not depend on any axioms
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.len_pos' does not depend on any axioms
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.vtx_place' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.vtx_circuit' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.vtx_common' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.vtx_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.vtx_self' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.coord_vtx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_vtx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.vertex_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.expo_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_lt_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.far_no_tie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.level_config' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.config_base_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.nominal_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.config_tie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.config_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.firstCoord_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.hull_config' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.card_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.ncard_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.ncard_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.cut_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.cut_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.cut_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.exists_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.markedDisk_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.base_tie_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_outgoing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_incoming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.lev_vtx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.level_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.shift_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.sample_inj' depends on axioms: [propext]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.nominal_lt_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.nominal_lt_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.nominal_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.incoming_ne' depends on axioms: [propext, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Table.measured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_orderTypes_of_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.interior_zeroSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_curve_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.hereditary_markedDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.hereditary_markedDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk.markedDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.mem_hull_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_minimalFailure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_unit_shift_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_unit_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.sign_eq_majority' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.outside_parabola' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.outside_of_mem_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.same_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.view_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.sign_eq_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_twoCenters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.eval_linePoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.linePoly_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_generic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_add_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_three_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.not_card_le_of_forall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.exists_degree_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.trianglePoints_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.wheelPoints_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.trianglePoints_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.wheelPoints_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.triangle_realizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.wheel_realizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.triangle_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.triangle_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.wheel_centre_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.wheel_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.wheel_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.triangle_markedDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.not_markedDisk_of_insideTriangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.one_mem_withoutCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.three_mem_withoutCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.zero_notMem_withoutCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.eval_of_totalDegree_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.eq_zero_of_totalDegree_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.eq_zero_of_three_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.triangle_not_markedDegree_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.eval_lineThrough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.lineThrough_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.triangle_restrict_markedDegree_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.two_le_degreeBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.orientDet_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.orientDet_reversed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.realizes_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.not_realizes_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.not_realizes_coinciding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.triangle_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.no_collinear_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.hull_of_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.corner_mem_hull_wheel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.centre_notMem_hull_wheel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.centre_mem_interior_wheel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.corner_notMem_interior_wheel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.corner_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.centre_not_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.restrict_keeps_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.restrict_adds_no_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.markedDisk_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.markedDisk_wheel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.not_markedDisk_wheelAllMarked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.mem_zeroSet_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.notMem_zeroSet_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.markedDegree_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.not_markedDegree_one_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.triangle_minimalFailure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.triangle_not_uninscribable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.two_le_degreeBound_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.degreeBound_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.union_of_two_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.integers_not_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.semialgebraic_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.full_not_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.mem_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.notMem_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.lines_definable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.lines_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.mem_integerColumns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.notMem_integerColumns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.integerColumns_not_definable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.mem_hull_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.markedDisk_of_interior_le_two_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.definable_family_obstruction_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.polynomial_obstruction_nonvacuous' does not depend on any axioms
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.no_universal_zeroSet_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.degreeBound_eq_nonvacuous' does not depend on any axioms
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.large_minimal_degree_failures_nonvacuous' does not depend on any axioms
+'NoUniformDegreeBoundCurvesThroughExtremePoints.Sanity.large_minimally_uninscribable_nonvacuous' does not depend on any axioms

@@ -1,0 +1,303 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Unbounded curve degree with three interior points"
+  description: "A simple order type records whether each triple of finitely many labeled points in the plane, no three collinear, turns left or right. The extreme points are the vertices of the convex hull, and the others are interior. For order types with at most k interior points, Dobbins and Lee asked whether the extreme points can always lie on an algebraic curve of some bounded degree d_k. They also asked whether only finitely many with three interior points are minimally uninscribable. We prove that both answers are no: d_k is infinite for every k >= 3, and there are arbitrarily large minimally uninscribable order types with exactly three interior points. More generally, for a definable family of plane sets with empty interior in an o-minimal expansion of the real field, there are order types with three interior points such that every realization has a fixed fraction of its extreme points outside each set of the family. Lean proves 9 of 9 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/unbounded-curve-degree-three-interior-points"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.MG", "math.CO", "math.LO"]
+  msc2020: ["52C35", "52C40", "03C64", "14P10"]
+
+sources:
+  - title: "Unbounded curve degree with three interior points"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25856617"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25856617"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion page of this package. The compared theorems state its results, and the library proves them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/unbounded-curve-degree-three-interior-points."
+  - title: "Inscribable order types"
+    authors:
+      - "Michael Gene Dobbins"
+      - "Seunghun Lee"
+    id: "https://arxiv.org/abs/2206.01253"
+    type: paper
+    location: "arXiv:2206.01253v2, Theorem 1.2"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Theorem 1.2 (every simple order type with at most 2 interior points is inscribable) is markedDisk_of_interior_le_two. The written proof uses it in Section 7, for the upper bound d_k <= 2 for k <= 2 and, in the arguments for minimal failures of the degree-d condition and of the marked disk condition, to rule out fewer than three interior points. Lean does not assume it and proves it by another argument than the paper. The paper also gives d_k = 2 for k <= 2 and d_k >= 3 for k >= 3, which degreeBound_eq contains. It asks Questions 1.5, 1.6 and 4.3. no_universal_zeroSet, degreeBound_eq and large_minimally_uninscribable answer them negatively, the first two for k >= 3."
+  - title: "From Crossing-Free Graphs on Wheel Sets to Embracing Simplices and Polytopes with Few Vertices"
+    authors:
+      - "Alexander Pilz"
+      - "Emo Welzl"
+      - "Manuel Wettstein"
+    id: "https://arxiv.org/abs/1812.01595"
+    type: paper
+    location: "arXiv:1812.01595v2, proof of Theorem 1"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "The proof of Theorem 1 realizes each order type with one interior point with its extreme points on a circle around the interior point. The inscription on a circle is the case of one interior point of markedDisk_of_interior_le_two, which Lean proves by another argument."
+  - title: "An Introduction to O-minimal Geometry"
+    authors:
+      - "Michel Coste"
+    id: "https://arxiv.org/abs/2611.32426"
+    type: paper
+    location: "https://arxiv.org/abs/2611.32426, version 1, Theorems 2.1, 2.9, 2.10 and 3.1"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "States the monotonicity theorem (2.1), uniform finiteness (2.9), cell decomposition (2.10) and definable choice (3.1). The written proof uses cell decomposition for the monotone lists and for the bound on the number of changes. Lean has the other three in the folder OMinimal, the monotonicity theorem as exists_isContinuousMonotonicityPartition_of_definableFun. The proof uses these consequences for o-minimal expansions of the ordered real field: exists_monotone_pieces (off a finite set a definable function of one variable is continuous, and near each point outside that set it is nondecreasing or nonincreasing), exists_ncard_le (if all fibers of a definable family of subsets of the line are finite, their sizes are uniformly bounded) and exists_choice (a definable choice of a real number in each nonempty fiber of such a family). Section 1.2 describes the semialgebraic sets."
+  - title: "Cell decomposition"
+    authors:
+      - "Thomas Scanlon"
+    id: "https://wp.math.berkeley.edu/model-theory/2024/10/30/cell-decomposition/"
+    type: web discussion
+    location: "https://wp.math.berkeley.edu/model-theory/2024/10/30/cell-decomposition/, Cell Decomposition Theorem"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "A page of the Berkeley Model Theory Seminar of October 30, 2024. The written proof links to it for the cell decomposition theorem, which Lean has for o-minimal expansions of the ordered real field as exists_cellPartition_zero in the folder OMinimal."
+  - title: "Tame topology and o-minimal structures"
+    authors:
+      - "Lou van den Dries"
+    id: "https://zbmath.org/0953.03045"
+    type: book
+    location: "https://zbmath.org/0953.03045, London Mathematical Society Lecture Note Series 248, Cambridge University Press, 1998"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Source for cell decomposition. As quoted in Coste, Theorem 2.10. The book was not read. The copied file Structure.lean takes its definition of an o-minimal structure from it."
+  - title: "Definable sets in ordered structures. I"
+    authors:
+      - "Anand Pillay"
+      - "Charles Steinhorn"
+    id: "https://doi.org/10.1090/S0002-9947-1986-0833697-X"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9947-1986-0833697-X, Transactions of the American Mathematical Society 295 (1986), 565-592"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "One of the two papers that Coste names as the origin of his treatment of monotonicity, here for the monotonicity theorem, as quoted in Coste, Theorem 2.1. The paper was not read. The copied file MonotonicityGlobal.lean proves the theorem."
+  - title: "Definable sets in ordered structures. II"
+    authors:
+      - "Julia F. Knight"
+      - "Anand Pillay"
+      - "Charles Steinhorn"
+    id: "https://doi.org/10.1090/S0002-9947-1986-0833698-1"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9947-1986-0833698-1, Transactions of the American Mathematical Society 295 (1986), 593-605"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The other paper that Coste names as the origin of his treatment of monotonicity, here for the monotonicity theorem and cell decomposition, as quoted in Coste, Theorem 2.1 and as quoted in Coste, Theorem 2.10. The paper was not read. The copied files MonotonicityGlobal.lean and CellDecomposition.lean prove the two theorems, the second for expansions of the real field."
+  - title: "o-Minimal structures in Algebraic Geometry"
+    authors:
+      - "Benjamin Bakker"
+      - "Yohan Brunebarbe"
+      - "Bruno Klingler"
+      - "Amador Martin-Pizarro"
+      - "Olivier de Gaay Fortman"
+    id: "https://www.math.ens.psl.eu/~odegaay/Freiburg.pdf"
+    type: other
+    location: "https://www.math.ens.psl.eu/~odegaay/Freiburg.pdf, Theorem 1.16"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Notes by Olivier de Gaay Fortman of a summer school in Freiburg in 2019. Theorem 1.16, from the introductory talk by Amador Martin-Pizarro, is the Tarski-Seidenberg theorem in the form that the written proof uses. Lean proves it as hasSignRepresentation_of_definable and semialgebraic_isOMinimal."
+  - title: "Real Algebraic Geometry"
+    authors:
+      - "Jacek Bochnak"
+      - "Michel Coste"
+      - "Marie-Françoise Roy"
+    id: "https://zbmath.org/0912.14023"
+    type: book
+    location: "Springer, 1998"
+    relationship: background
+    author_endorsement: n/a
+    note: "A standard reference for semialgebraic sets. The book was not read."
+  - title: "Ordering by divisibility in abstract algebras"
+    authors:
+      - "Graham Higman"
+    id: "https://doi.org/10.1112/plms/s3-2.1.326"
+    type: paper
+    location: "https://doi.org/10.1112/plms/s3-2.1.326, Proceedings of the London Mathematical Society 2 (1952), 326-336"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The original source of Higman's lemma on words, as quoted in Powell, Theorem 1. The paper was not read. The lemma for finite alphabets is wellQuasiOrdered_sublist. The written proof proves it, and Lean takes it from Mathlib."
+  - title: "Applying Gödel's Dialectica Interpretation to Obtain a Constructive Proof of Higman's Lemma"
+    authors:
+      - "Thomas Powell"
+    id: "https://arxiv.org/abs/1210.3117"
+    type: paper
+    location: "arXiv:1210.3117, Theorem 1"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Theorem 1 states Higman's lemma, which exists_two_starts uses for finite alphabets. The written proof proves that case, and Lean takes it from Mathlib as wellQuasiOrdered_sublist. The constructive proof of this paper is not used."
+  - title: "formal-papers (PaperLib)"
+    authors:
+      - "Google DeepMind"
+    id: "https://github.com/google-deepmind/formal-papers"
+    type: other
+    location: "https://github.com/google-deepmind/formal-papers, commit 829bf655c57354b315b04986a4be2a6d4e7388a4"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Lean code under the Apache License 2.0. The 15 files in the folder OMinimal are copied from its library PaperLib, with unused parts left out and changed imports, headers and proof steps. They prove cell decomposition, uniform finiteness and definable choice in o-minimal expansions of the ordered real field, and the monotonicity theorem in densely ordered o-minimal structures."
+  - title: "entropy-cone-not-semialgebraic"
+    authors:
+      - "Julius Chandler"
+    id: "https://github.com/xttglobal/entropy-cone-not-semialgebraic"
+    type: other
+    location: "https://github.com/xttglobal/entropy-cone-not-semialgebraic, commit 78b0ad2397a771c737d32989f62084b8cfea70fd, folder SPLP"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Lean code under the Apache License 2.0, copyright XTT. The 26 files in the folder RealElimination are copied from it, with unused parts left out and changed imports and proof steps. They prove the Tarski-Seidenberg theorem. Six of them are its modified port of real_closed_field."
+  - title: "real_closed_field"
+    authors:
+      - "Alain Chavarri Villarello"
+      - "Pedro Saccomani"
+      - "Sarah Pereira"
+      - "Tomaz Mascarenhas"
+    id: "https://github.com/artie2000/real_closed_field"
+    type: other
+    location: "https://github.com/artie2000/real_closed_field, commit dd7b36ea30300a100ed9a44b6fdcd85b0830276b"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Lean code under the Apache License 2.0. The origin of the six files on Sturm's theorem in the folder RealElimination, whose names begin with Sturm. They were copied through entropy-cone-not-semialgebraic."
+  - title: "Dobbins-Lee Q4.5: 12-pt 3-interior non-realizable order type"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.24692257"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24692257"
+    relationship: background
+    author_endorsement: participated
+    note: "An earlier result of ours. It gives a simple abstract order type with three interior points that has no realization. The present theorems are about realizable order types and do not use it."
+  - title: "An infinite family of minor-minimal nonrealizable 3-chirotopes"
+    authors:
+      - "Jürgen Bokowski"
+      - "Bernd Sturmfels"
+    id: "https://doi.org/10.1007/BF01160956"
+    type: paper
+    location: "Mathematische Zeitschrift 200 (1989)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Not read. Known from its review zbMATH 0645.05027. The minimal obstructions there are to realizability itself. Those of the present result are realizable."
+  - title: "Arrangements of Pseudocircles: On Circularizability"
+    authors:
+      - "Stefan Felsner"
+      - "Manfred Scheucher"
+    id: "https://arxiv.org/abs/1712.02149"
+    type: paper
+    location: "arXiv:1712.02149"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Which small arrangements of pseudocircles can be drawn with circles. It does not treat order types with interior points."
+  - title: "Combinatorial Inscribability Obstructions for Higher-Dimensional Polytopes"
+    authors:
+      - "Joseph Doolittle"
+      - "Jean-Philippe Labbé"
+      - "Carsten E. M. C. Lange"
+      - "Rainer Sinn"
+      - "Jonathan Spreer"
+      - "Günter M. Ziegler"
+    id: "https://arxiv.org/abs/1910.05241"
+    type: paper
+    location: "arXiv:1910.05241"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Obstructions to inscribed realizations of polytopes of dimension four and higher. It does not treat planar order types."
+  - title: "Scribability Problems for Polytopes"
+    authors:
+      - "Hao Chen"
+      - "Arnau Padrol"
+    id: "https://arxiv.org/abs/1508.03537"
+    type: paper
+    location: "arXiv:1508.03537"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Polytopes whose faces are tangent to a sphere or cut it. It does not treat planar order types."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "NoUniformDegreeBoundCurvesThroughExtremePoints"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "NoUniformDegreeBoundCurvesThroughExtremePoints/Verify.lean"
+  sanity_file: "NoUniformDegreeBoundCurvesThroughExtremePoints/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 9
+  # Rows of fidelity.json, not theorems: 10 claims of this finding and 1 earlier result. See status.scope.
+  exact_claims: 11
+  total_claims: 11
+  claims_counted_in: "NoUniformDegreeBoundCurvesThroughExtremePoints/receipt.json"
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - title: "formal-papers (PaperLib)"
+    id: "https://github.com/google-deepmind/formal-papers"
+    relationship: adapts
+    note: "By Google DeepMind, Apache License 2.0, commit 829bf655c57354b315b04986a4be2a6d4e7388a4. Its Lean proofs of cell decomposition, uniform finiteness and definable choice in o-minimal expansions of the ordered real field, and of the monotonicity theorem in densely ordered o-minimal structures, are copied into the folder OMinimal. The copied files do not treat order types."
+  - title: "entropy-cone-not-semialgebraic"
+    id: "https://github.com/xttglobal/entropy-cone-not-semialgebraic"
+    relationship: adapts
+    note: "By Julius Chandler (XTT), Apache License 2.0, commit 78b0ad2397a771c737d32989f62084b8cfea70fd. Its Lean proof of the Tarski-Seidenberg theorem is copied into the folder RealElimination. The project does not treat order types."
+  - title: "real_closed_field"
+    id: "https://github.com/artie2000/real_closed_field"
+    relationship: adapts
+    note: "By Alain Chavarri Villarello, Pedro Saccomani, Sarah Pereira and Tomaz Mascarenhas, Apache License 2.0, commit dd7b36ea30300a100ed9a44b6fdcd85b0830276b. The origin of the six files on Sturm's theorem in the folder RealElimination, which were copied through entropy-cone-not-semialgebraic."
+
+status:
+  scope: "All 9 compared theorems, without an unproved hypothesis from the literature. The placeholders in Challenge.lean are separate from the proved library. The audit in NoUniformDegreeBoundCurvesThroughExtremePoints/fidelity.json has 11 rows, all graded exact, and exact_claims, total_claims and the coverage in receipt.json count all 11. Ten rows, C1 to C10, are claims of this finding and have counts_as_lean true. The other row, S1, is Theorem 1.2 of Dobbins and Lee, markedDisk_of_interior_le_two. It is proved here but is an earlier result, so it has counts_as_lean false."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean 4.35.0 with Mathlib v4.35.0. Verify.lean prints the axioms of the declarations listed in it, among them the 9 compared theorems."
+      prompting_notes: "The AI system wrote the definitions, the statements, the proofs and the tests from the written statement and proof. The files in the folders OMinimal and RealElimination are copied from other projects and were adapted by the AI system."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems did the mathematical discovery, the written proof and the formalization. Challenge.lean contains the statements with placeholders for the proofs. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "The compared theorems state the results of the written proof without a change of strength. A fiber of a definable family is assumed to have empty interior. That this is the same as dimension at most one is not formalized. Several steps are proved by another route than in the written proof; sources/lean-proof.md lists them."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "NoUniformDegreeBoundCurvesThroughExtremePoints"
+  theorems:
+    - name: "mem_hull_iff"
+      informal: "For a simple realizable planar order type and any one realization P of it: a label is extreme, that is, extreme in every realization, if and only if its point is a vertex of the convex hull of P."
+    - name: "markedDisk_of_interior_le_two"
+      informal: "Every simple realizable planar order type with at most two interior points has a realization in a closed disk of positive radius with all extreme points on the boundary circle."
+    - name: "definable_family_obstruction"
+      informal: "Fix an o-minimal expansion of the ordered real field, r >= 1, and a definable family of plane sets S_a, a in T, with empty interior. There are eps > 0 and an integer H > 0 such that for every h >= H some simple realizable planar order type has exactly h extreme and three interior points, in every realization at most (1 - eps) h extreme points lie in S_a for each a in T, and every restriction that keeps at most r of the original extreme points satisfies the marked disk condition."
+    - name: "polynomial_obstruction"
+      informal: "For r >= 1 and d >= 2 there are eps > 0 and an integer H > 0 such that for every h >= H some simple realizable planar order type has exactly h extreme and three interior points, in every realization at most (1 - eps) h extreme points lie on the zero set of any nonzero real polynomial of total degree at most d, and every restriction that keeps at most r of the original extreme points satisfies the marked disk condition."
+    - name: "no_universal_zeroSet"
+      informal: "For every nonzero real polynomial f in two variables there is a simple realizable planar order type with exactly three interior points such that in every realization some extreme point is not on the zero set of f."
+    - name: "degreeBound_eq"
+      informal: "The least degree d_k that suffices for all simple realizable planar order types with at most k interior points, with the realization and the polynomial depending on the type, is 2 for k <= 2 and infinite for k >= 3."
+    - name: "large_minimal_degree_failures"
+      informal: "For every d >= 2 and every n there is a simple realizable planar order type with at least n extreme and exactly three interior points that fails the degree-d condition, while every proper restriction with the surviving marks satisfies it."
+    - name: "large_minimally_uninscribable"
+      informal: "For every n there is a simple realizable planar order type with at least n extreme and exactly three interior points that fails the marked disk condition, while every proper restriction with the surviving marks satisfies it."
+    - name: "three_interior_obstructions"
+      informal: "The conjunction of the statements of definable_family_obstruction, polynomial_obstruction, degreeBound_eq, large_minimal_degree_failures and large_minimally_uninscribable."

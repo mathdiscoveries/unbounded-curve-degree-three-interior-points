@@ -1,0 +1,425 @@
+{
+  "definitions": [
+    {
+      "equations": [
+        {
+          "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily.eq_1",
+          "statement": "∀ (L : FirstOrder.Language) [inst : L.Structure ℝ] {m : ℕ} (S : Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)), NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily L S = Set.univ.Definable L {x : Fin m ⊕ Fin 2 → ℝ | (fun (i : Fin m) => x (Sum.inl i), x (Sum.inr 0), x (Sum.inr 1)) ∈ S}"
+        }
+      ],
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily",
+      "type": "(L : FirstOrder.Language) →\n  [L.Structure ℝ] → {m : ℕ} → Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) → Prop",
+      "value": "fun (L : FirstOrder.Language) [L.Structure ℝ] {m : ℕ}\n    (S : Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)) =>\n  Set.univ.Definable L {x : Fin m ⊕ Fin 2 → ℝ | (fun (i : Fin m) => x (Sum.inl i), x (Sum.inr 0), x (Sum.inr 1)) ∈ S}"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsFiniteUnionOfIntervals",
+      "type": "Set ℝ → Prop",
+      "value": "fun (s : Set ℝ) => ∃ (F : Set (Set ℝ)), F.Finite ∧ (∀ I ∈ F, I.OrdConnected) ∧ s = ⋃₀ F"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure",
+      "type": "(NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType → Prop) →\n  NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType → Prop",
+      "value": "fun (Q : NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType → Prop)\n    (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) =>\n  ¬Q X.markHull ∧ ∀ (U : Set X.Label), U ≠ Set.univ → Q (X.markHull.restrict U)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "definable_add",
+              "type": "Set.univ.Definable L {x : Fin 3 → ℝ | x 0 + x 1 = x 2}"
+            },
+            {
+              "binder": "explicit",
+              "name": "definable_mul",
+              "type": "Set.univ.Definable L {x : Fin 3 → ℝ | x 0 * x 1 = x 2}"
+            },
+            {
+              "binder": "explicit",
+              "name": "definable_lt",
+              "type": "Set.univ.Definable L {x : Fin 2 → ℝ | x 0 < x 1}"
+            },
+            {
+              "binder": "explicit",
+              "name": "ominimal",
+              "type": "∀ (s : Set ℝ), Set.univ.Definable₁ L s → NoUniformDegreeBoundCurvesThroughExtremePoints.IsFiniteUnionOfIntervals s"
+            }
+          ],
+          "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.mk",
+          "type": "∀ {L : FirstOrder.Language} [inst : L.Structure ℝ],\n  Set.univ.Definable L {x : Fin 3 → ℝ | x 0 + x 1 = x 2} →\n    Set.univ.Definable L {x : Fin 3 → ℝ | x 0 * x 1 = x 2} →\n      Set.univ.Definable L {x : Fin 2 → ℝ | x 0 < x 1} →\n        (∀ (s : Set ℝ),\n            Set.univ.Definable₁ L s → NoUniformDegreeBoundCurvesThroughExtremePoints.IsFiniteUnionOfIntervals s) →\n          NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion L"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "definable_add",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.definable_add",
+          "type": "Set.univ.Definable L {x : Fin 3 → ℝ | x 0 + x 1 = x 2}"
+        },
+        {
+          "binder": "explicit",
+          "name": "definable_mul",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.definable_mul",
+          "type": "Set.univ.Definable L {x : Fin 3 → ℝ | x 0 * x 1 = x 2}"
+        },
+        {
+          "binder": "explicit",
+          "name": "definable_lt",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.definable_lt",
+          "type": "Set.univ.Definable L {x : Fin 2 → ℝ | x 0 < x 1}"
+        },
+        {
+          "binder": "explicit",
+          "name": "ominimal",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion.ominimal",
+          "type": "∀ (s : Set ℝ), Set.univ.Definable₁ L s → NoUniformDegreeBoundCurvesThroughExtremePoints.IsFiniteUnionOfIntervals s"
+        }
+      ],
+      "kind": "structure",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion",
+      "type": "(L : FirstOrder.Language) → [L.Structure ℝ] → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree",
+      "type": "ℕ → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType → Prop",
+      "value": "fun (d : ℕ) (Y : NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType) =>\n  ∃ (P : Y.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane),\n    NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes Y.sign P ∧\n      ∃ (f : MvPolynomial (Fin 2) ℝ),\n        f ≠ 0 ∧ f.totalDegree ≤ d ∧ ∀ v ∈ Y.marks, P v ∈ NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk",
+      "type": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType → Prop",
+      "value": "fun (Y : NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType) =>\n  ∃ (P : Y.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane),\n    NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes Y.sign P ∧\n      ∃ (c : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) (ρ : ℝ),\n        0 < ρ ∧\n          (∀ (v : Y.Label), ((P v).1 - c.1) ^ 2 + ((P v).2 - c.2) ^ 2 ≤ ρ ^ 2) ∧\n            ∀ v ∈ Y.marks, ((P v).1 - c.1) ^ 2 + ((P v).2 - c.2) ^ 2 = ρ ^ 2"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "Label",
+              "type": "Type"
+            },
+            {
+              "binder": "explicit",
+              "name": "finite",
+              "type": "Finite Label"
+            },
+            {
+              "binder": "explicit",
+              "name": "sign",
+              "type": "Label → Label → Label → SignType"
+            },
+            {
+              "binder": "explicit",
+              "name": "marks",
+              "type": "Set Label"
+            }
+          ],
+          "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.mk",
+          "type": "(Label : Type) →\n  Finite Label →\n    (Label → Label → Label → SignType) → Set Label → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "Label",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.Label",
+          "type": "Type"
+        },
+        {
+          "binder": "explicit",
+          "name": "finite",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.finite",
+          "type": "Finite Label"
+        },
+        {
+          "binder": "explicit",
+          "name": "sign",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.sign",
+          "type": "Label → Label → Label → SignType"
+        },
+        {
+          "binder": "explicit",
+          "name": "marks",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.marks",
+          "type": "Set Label"
+        }
+      ],
+      "kind": "structure",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType",
+      "type": "Type 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.restrict.eq_1",
+          "statement": "∀ (Y : NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType) (U : Set Y.Label), Y.restrict U = { Label := (↑U : Type), finite := ⋯, sign := fun (i j k : (↑U : Type)) => Y.sign (↑i : Y.Label) (↑j : Y.Label) (↑k : Y.Label), marks := {v : (↑U : Type) | (↑v : Y.Label) ∈ Y.marks} }"
+        }
+      ],
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.restrict",
+      "type": "(Y : NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType) →\n  Set Y.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType",
+      "value": "fun (Y : NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType) (U : Set Y.Label) =>\n  { Label := ↑U, finite := ⋯, sign := fun (i j k : ↑U) => Y.sign ↑i ↑j ↑k, marks := {v : ↑U | ↑v ∈ Y.marks} }",
+      "value_typed": "fun (Y : NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType) (U : Set Y.Label) =>\n  { Label := (↑U : Type), finite := ⋯,\n    sign := fun (i j k : (↑U : Type)) => Y.sign (↑i : Y.Label) (↑j : Y.Label) (↑k : Y.Label),\n    marks := {v : (↑U : Type) | (↑v : Y.Label) ∈ Y.marks} }"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.Plane",
+      "type": "Type",
+      "value": "ℝ × ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes",
+      "type": "{V : Type} → (V → V → V → SignType) → (V → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) → Prop",
+      "value": "fun {V : Type} (χ : V → V → V → SignType) (P : V → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) =>\n  Function.Injective P ∧\n    ∀ (i j k : V), SignType.sign (NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet (P i) (P j) (P k)) = χ i j k",
+      "value_typed": "fun {V : Type} (χ : V → V → V → SignType) (P : V → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) =>\n  Function.Injective P ∧\n    ∀ (i j k : V),\n      (SignType.sign : ℝ → SignType) (NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet (P i) (P j) (P k)) =\n        χ i j k"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "Label",
+              "type": "Type"
+            },
+            {
+              "binder": "explicit",
+              "name": "finite",
+              "type": "Finite Label"
+            },
+            {
+              "binder": "explicit",
+              "name": "sign",
+              "type": "Label → Label → Label → SignType"
+            },
+            {
+              "binder": "explicit",
+              "name": "simple",
+              "type": "∀ (i j k : Label), i ≠ j → i ≠ k → j ≠ k → sign i j k ≠ 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "realizable",
+              "type": "∃ (P : Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes sign P"
+            }
+          ],
+          "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.mk",
+          "type": "(Label : Type) →\n  Finite Label →\n    (sign : Label → Label → Label → SignType) →\n      (∀ (i j k : Label), i ≠ j → i ≠ k → j ≠ k → sign i j k ≠ 0) →\n        (∃ (P : Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane),\n            NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes sign P) →\n          NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "Label",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.Label",
+          "type": "Type"
+        },
+        {
+          "binder": "explicit",
+          "name": "finite",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.finite",
+          "type": "Finite Label"
+        },
+        {
+          "binder": "explicit",
+          "name": "sign",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.sign",
+          "type": "Label → Label → Label → SignType"
+        },
+        {
+          "binder": "explicit",
+          "name": "simple",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.simple",
+          "type": "∀ (i j k : Label), i ≠ j → i ≠ k → j ≠ k → sign i j k ≠ 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "realizable",
+          "projection": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.realizable",
+          "type": "∃ (P : Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes sign P"
+        }
+      ],
+      "kind": "structure",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType",
+      "type": "Type 1"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.hull",
+      "type": "(X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) → Set X.Label",
+      "value": "fun (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) =>\n  {v : X.Label |\n    ∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane),\n      NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P →\n        P v ∈ Set.extremePoints ℝ ((convexHull ℝ) (Set.range P))}",
+      "value_typed": "fun (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) =>\n  {v : X.Label |\n    ∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane),\n      NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P →\n        P v ∈\n          Set.extremePoints ℝ\n            ((convexHull ℝ :\n                Set NoUniformDegreeBoundCurvesThroughExtremePoints.Plane →\n                  Set NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)\n              (Set.range P))}"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.interiorLabels",
+      "type": "(X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) → Set X.Label",
+      "value": "fun (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) => X.hullᶜ"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType.markHull",
+      "type": "NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType →\n  NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType",
+      "value": "fun (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) =>\n  { Label := X.Label, finite := ⋯, sign := X.sign, marks := X.hull }"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound",
+      "type": "ℕ → ℕ∞",
+      "value": "fun (k : ℕ) =>\n  sInf\n    {D : ℕ∞ |\n      ∃ (d : ℕ),\n        D = ↑d ∧\n          ∀ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType),\n            X.interiorLabels.ncard ≤ k → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree d X.markHull}",
+      "value_typed": "fun (k : ℕ) =>\n  sInf\n    {D : ℕ∞ |\n      ∃ (d : ℕ),\n        D = (↑d : ℕ∞) ∧\n          ∀ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType),\n            X.interiorLabels.ncard ≤ k → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree d X.markHull}"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.orientDet",
+      "type": "NoUniformDegreeBoundCurvesThroughExtremePoints.Plane →\n  NoUniformDegreeBoundCurvesThroughExtremePoints.Plane → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane → ℝ",
+      "value": "fun (p q r : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) =>\n  (q.1 - p.1) * (r.2 - p.2) - (q.2 - p.2) * (r.1 - p.1)"
+    },
+    {
+      "kind": "def",
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet",
+      "type": "MvPolynomial (Fin 2) ℝ → Set NoUniformDegreeBoundCurvesThroughExtremePoints.Plane",
+      "value": "fun (f : MvPolynomial (Fin 2) ℝ) =>\n  {p : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane | (MvPolynomial.eval ![p.1, p.2]) f = 0}",
+      "value_typed": "fun (f : MvPolynomial (Fin 2) ℝ) =>\n  {p : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane |\n    (MvPolynomial.eval ![p.1, p.2] : MvPolynomial (Fin (Nat.succ 0).succ) ℝ → ℝ) f = 0}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedOrderType.restrict",
+      "details": [
+        "Set.restrict"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound",
+      "details": [
+        "InfSet.sInf",
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.definable_family_obstruction",
+      "statement": "∀ (L : FirstOrder.Language) [inst : L.Structure ℝ], NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion L → ∀ (r : ℕ), 1 ≤ r → ∀ (m : ℕ) (T : Set (Fin m → ℝ)) (S : Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)), Set.univ.Definable L T → NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily L S → (∀ z ∈ S, z.1 ∈ T) → (∀ a ∈ T, interior {p : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane | (a, p) ∈ S} = ∅) → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ a ∈ T, ↑{v : X.Label | v ∈ X.hull ∧ (a, P v) ∈ S}.ncard ≤ (1 - ε) * ↑h) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)",
+      "statement_sha256": "b6309d40d71bd0d06fc56817f2371a0f81cf5cd94f177c2069ab2e814449201b",
+      "statement_typed": "∀ (L : FirstOrder.Language) [inst : L.Structure ℝ], NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion L → ∀ (r : ℕ), 1 ≤ r → ∀ (m : ℕ) (T : Set (Fin m → ℝ)) (S : Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)), Set.univ.Definable L T → NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily L S → (∀ z ∈ S, z.1 ∈ T) → (∀ a ∈ T, interior {p : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane | (a, p) ∈ S} = ∅) → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ a ∈ T, (↑{v : X.Label | v ∈ X.hull ∧ (a, P v) ∈ S}.ncard : ℝ) ≤ (1 - ε) * (↑h : ℝ)) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)"
+    },
+    {
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound_eq",
+      "statement": "∀ (k : ℕ), NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound k = if k ≤ 2 then 2 else ⊤",
+      "statement_sha256": "05f9d81e244bc9c0f1a55d9e47361507cc4883c15edc7dc5f905dfa8a7a88d93"
+    },
+    {
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimal_degree_failures",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (n : ℕ), ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), n ≤ X.hull.ncard ∧ X.interiorLabels.ncard = 3 ∧ NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure (NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree d) X",
+      "statement_sha256": "e16fd363007c536a8baf5e59615175e2a698e420802cb921412d933181fc6b53"
+    },
+    {
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.large_minimally_uninscribable",
+      "statement": "∀ (n : ℕ), ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), n ≤ X.hull.ncard ∧ X.interiorLabels.ncard = 3 ∧ NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk X",
+      "statement_sha256": "cc55355b8602b0b3afc22e03ed2f0da104324751170bd243cc12ca3f4c2d0b2d"
+    },
+    {
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.markedDisk_of_interior_le_two",
+      "statement": "∀ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.interiorLabels.ncard ≤ 2 → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk X.markHull",
+      "statement_sha256": "d3f5a0ecba33da7f191523e96bb6eb0e2fa417da3fb64e2ebcd565488ef39e62"
+    },
+    {
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.mem_hull_iff",
+      "statement": "∀ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ (v : X.Label), v ∈ X.hull ↔ P v ∈ Set.extremePoints ℝ ((convexHull ℝ) (Set.range P))",
+      "statement_sha256": "c014325093831ff1df8e01d866e5a38d26fb6f861bba2b2900f1a73c0939e7df",
+      "statement_typed": "∀ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType) (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ (v : X.Label), v ∈ X.hull ↔ P v ∈ Set.extremePoints ℝ ((convexHull ℝ : Set NoUniformDegreeBoundCurvesThroughExtremePoints.Plane → Set NoUniformDegreeBoundCurvesThroughExtremePoints.Plane) (Set.range P))"
+    },
+    {
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.no_universal_zeroSet",
+      "statement": "∀ (f : MvPolynomial (Fin 2) ℝ), f ≠ 0 → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.interiorLabels.ncard = 3 ∧ ∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∃ v ∈ X.hull, P v ∉ NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f",
+      "statement_sha256": "b44fde004de3f2803e7aea52c671573c65b13aef422a9620492392ebc1703ed0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.polynomial_obstruction",
+      "statement": "∀ (r d : ℕ), 1 ≤ r → 2 ≤ d → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ (f : MvPolynomial (Fin 2) ℝ), f ≠ 0 → f.totalDegree ≤ d → ↑{v : X.Label | v ∈ X.hull ∧ P v ∈ NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f}.ncard ≤ (1 - ε) * ↑h) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)",
+      "statement_sha256": "bc476a101841670d69f0a8095b416458108ebf5dcf1bf0e594a43098661844c0",
+      "statement_typed": "∀ (r d : ℕ), 1 ≤ r → 2 ≤ d → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ (f : MvPolynomial (Fin 2) ℝ), f ≠ 0 → f.totalDegree ≤ d → (↑{v : X.Label | v ∈ X.hull ∧ P v ∈ NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f}.ncard : ℝ) ≤ (1 - ε) * (↑h : ℝ)) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "NoUniformDegreeBoundCurvesThroughExtremePoints.three_interior_obstructions",
+      "statement": "(∀ (L : FirstOrder.Language) [inst : L.Structure ℝ], NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion L → ∀ (r : ℕ), 1 ≤ r → ∀ (m : ℕ) (T : Set (Fin m → ℝ)) (S : Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)), Set.univ.Definable L T → NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily L S → (∀ z ∈ S, z.1 ∈ T) → (∀ a ∈ T, interior {p : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane | (a, p) ∈ S} = ∅) → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ a ∈ T, ↑{v : X.Label | v ∈ X.hull ∧ (a, P v) ∈ S}.ncard ≤ (1 - ε) * ↑h) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)) ∧ (∀ (r d : ℕ), 1 ≤ r → 2 ≤ d → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ (f : MvPolynomial (Fin 2) ℝ), f ≠ 0 → f.totalDegree ≤ d → ↑{v : X.Label | v ∈ X.hull ∧ P v ∈ NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f}.ncard ≤ (1 - ε) * ↑h) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)) ∧ (∀ (k : ℕ), NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound k = if k ≤ 2 then 2 else ⊤) ∧ (∀ (d : ℕ), 2 ≤ d → ∀ (n : ℕ), ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), n ≤ X.hull.ncard ∧ X.interiorLabels.ncard = 3 ∧ NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure (NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree d) X) ∧ ∀ (n : ℕ), ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), n ≤ X.hull.ncard ∧ X.interiorLabels.ncard = 3 ∧ NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk X",
+      "statement_sha256": "ac3374007dc1c95ccd089bdaea051a6f3a02052a0312a7183bbb851e6ca24c2a",
+      "statement_typed": "(∀ (L : FirstOrder.Language) [inst : L.Structure ℝ], NoUniformDegreeBoundCurvesThroughExtremePoints.IsOMinimalRealFieldExpansion L → ∀ (r : ℕ), 1 ≤ r → ∀ (m : ℕ) (T : Set (Fin m → ℝ)) (S : Set ((Fin m → ℝ) × NoUniformDegreeBoundCurvesThroughExtremePoints.Plane)), Set.univ.Definable L T → NoUniformDegreeBoundCurvesThroughExtremePoints.IsDefinableFamily L S → (∀ z ∈ S, z.1 ∈ T) → (∀ a ∈ T, interior {p : NoUniformDegreeBoundCurvesThroughExtremePoints.Plane | (a, p) ∈ S} = ∅) → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ a ∈ T, (↑{v : X.Label | v ∈ X.hull ∧ (a, P v) ∈ S}.ncard : ℝ) ≤ (1 - ε) * (↑h : ℝ)) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)) ∧ (∀ (r d : ℕ), 1 ≤ r → 2 ≤ d → ∃ (ε : ℝ), 0 < ε ∧ ∃ (H : ℕ), 0 < H ∧ ∀ (h : ℕ), H ≤ h → ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), X.hull.ncard = h ∧ X.interiorLabels.ncard = 3 ∧ (∀ (P : X.Label → NoUniformDegreeBoundCurvesThroughExtremePoints.Plane), NoUniformDegreeBoundCurvesThroughExtremePoints.Realizes X.sign P → ∀ (f : MvPolynomial (Fin 2) ℝ), f ≠ 0 → f.totalDegree ≤ d → (↑{v : X.Label | v ∈ X.hull ∧ P v ∈ NoUniformDegreeBoundCurvesThroughExtremePoints.zeroSet f}.ncard : ℝ) ≤ (1 - ε) * (↑h : ℝ)) ∧ ∀ (U : Set X.Label), (U ∩ X.hull).ncard ≤ r → NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk (X.markHull.restrict U)) ∧ (∀ (k : ℕ), NoUniformDegreeBoundCurvesThroughExtremePoints.degreeBound k = if k ≤ 2 then 2 else ⊤) ∧ (∀ (d : ℕ), 2 ≤ d → ∀ (n : ℕ), ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), n ≤ X.hull.ncard ∧ X.interiorLabels.ncard = 3 ∧ NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure (NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDegree d) X) ∧ ∀ (n : ℕ), ∃ (X : NoUniformDegreeBoundCurvesThroughExtremePoints.SimpleOrderType), n ≤ X.hull.ncard ∧ X.interiorLabels.ncard = 3 ∧ NoUniformDegreeBoundCurvesThroughExtremePoints.IsMinimalFailure NoUniformDegreeBoundCurvesThroughExtremePoints.MarkedDisk X"
+    }
+  ]
+}
